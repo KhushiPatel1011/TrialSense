@@ -1,0 +1,251 @@
+topic_id,method,rank,nct_id,title,label,screening,cross_score
+1,V1_BM25,1,NCT00064987,Follicle Stimulating Hormone (FSH) to Improve Testicular Development in Men With Hypogonadism,1,NO_DETECTED_CONFLICT,-5.6466198
+1,V1_BM25,2,NCT00493961,Studying the Effects of 7 Days of Gonadotropin Releasing Hormone (GnRH) Treatment in Men With Hypogonadism,2,NO_DETECTED_CONFLICT,-5.8155308
+1,V1_BM25,3,NCT00240981,TOM: Testosterone in Older Men With Sarcopenia,1,CONFLICT,-4.9517307
+1,V1_BM25,4,NCT00183040,HORMA: Hormonal Regulators of Muscle and Metabolism in Aging,1,CONFLICT,-6.0285730
+1,V1_BM25,5,NCT00287586,Testosterone Replacement in Older Men and Atherosclerosis Progression,1,CONFLICT,-4.2354031
+1,V1_BM25,6,NCT00340665,Study of Infant Diets on Estrogen Activity and Development,0,CONFLICT,-8.0842772
+1,V1_BM25,7,NCT00392756,Examination of Idiopathic Hypogonadotropic Hypogonadism (IHH)and Kallmann Syndrome (KS),2,INSUFFICIENT_EVIDENCE,-2.9919126
+1,V1_BM25,8,NCT00494208,TDSM- Testosterone Dose Response in Surgically Menopausal Women,1,CONFLICT,-5.3344994
+1,V1_BM25,9,NCT00930007,Sleep-wake Changes of Luteinizing Hormone Frequency in Pubertal Girls With and Without High Testosterone,1,CONFLICT,-6.1762366
+1,V1_BM25,10,NCT00223860,Provocative Testing Using LHRH and hCG of the Pituitary-Gonadal Axis in Persons With Spinal Cord Injury.,0,INSUFFICIENT_EVIDENCE,-5.1875353
+1,V4_hard,1,NCT00064987,Follicle Stimulating Hormone (FSH) to Improve Testicular Development in Men With Hypogonadism,1,NO_DETECTED_CONFLICT,-5.6466198
+1,V4_hard,2,NCT00493961,Studying the Effects of 7 Days of Gonadotropin Releasing Hormone (GnRH) Treatment in Men With Hypogonadism,2,NO_DETECTED_CONFLICT,-5.8155308
+1,V4_hard,3,NCT00392756,Examination of Idiopathic Hypogonadotropic Hypogonadism (IHH)and Kallmann Syndrome (KS),2,INSUFFICIENT_EVIDENCE,-2.9919126
+1,V4_hard,4,NCT00223860,Provocative Testing Using LHRH and hCG of the Pituitary-Gonadal Axis in Persons With Spinal Cord Injury.,0,INSUFFICIENT_EVIDENCE,-5.1875353
+1,V4_hard,5,NCT00351819,Effects of Testosterone Replacement on Pain Sensitivity and Pain Perception,1,NO_DETECTED_CONFLICT,-6.1789184
+1,V4_hard,6,NCT00421460,The Therapy of Nebido as Mono or in Combination With PDE-5 Inhibitors in Hypogonadal Patients With Erectile Dysfunction,2,INSUFFICIENT_EVIDENCE,-6.6306124
+1,V4_hard,7,NCT00729859,CEP-1 Hormonal Regulation of Circulating Endothelial Progenitor Cells and HDL-C in Men,0,INSUFFICIENT_EVIDENCE,-6.7859526
+1,V4_hard,8,NCT00839319,HOP-3 Manipulation of the Intratesticular Hormonal Milieu With Exogenous Testosterone,0,INSUFFICIENT_EVIDENCE,-5.2146387
+1,V4_hard,9,NCT00975650,Efficacy and Tolerability of an Intra-Nasal Testosterone Product,1,INSUFFICIENT_EVIDENCE,-6.2939310
+1,V4_hard,10,NCT00378690,A Phase IIIb Study of Intermittent Versus Continuous Hormone Deprivation Treatment With ELIGARD,0,INSUFFICIENT_EVIDENCE,-8.3074589
+1,V8_cross,1,NCT00392756,Examination of Idiopathic Hypogonadotropic Hypogonadism (IHH)and Kallmann Syndrome (KS),2,INSUFFICIENT_EVIDENCE,-2.9919126
+1,V8_cross,2,NCT00287586,Testosterone Replacement in Older Men and Atherosclerosis Progression,1,CONFLICT,-4.2354031
+1,V8_cross,3,NCT00104572,Effects of Aromatase Inhibition Versus Testosterone in Older Men With Low Testosterone: Randomized-Controlled Trial.,1,CONFLICT,-4.2907739
+1,V8_cross,4,NCT00240981,TOM: Testosterone in Older Men With Sarcopenia,1,CONFLICT,-4.9517307
+1,V8_cross,5,NCT00223860,Provocative Testing Using LHRH and hCG of the Pituitary-Gonadal Axis in Persons With Spinal Cord Injury.,0,INSUFFICIENT_EVIDENCE,-5.1875353
+1,V8_cross,6,NCT00839319,HOP-3 Manipulation of the Intratesticular Hormonal Milieu With Exogenous Testosterone,0,INSUFFICIENT_EVIDENCE,-5.2146387
+1,V8_cross,7,NCT00494208,TDSM- Testosterone Dose Response in Surgically Menopausal Women,1,CONFLICT,-5.3344994
+1,V8_cross,8,NCT00345969,Exercise and Testosterone Therapy in Elderly Men With Physical Frailty,1,CONFLICT,-5.4448214
+1,V8_cross,9,NCT00392457,Investigating the Regulation of Reproductive Hormones in Adult Men,0,INSUFFICIENT_EVIDENCE,-5.4842839
+1,V8_cross,10,NCT00161486,The Effects of Testosterone on Prostate Tissue (ACYP-1),1,CONFLICT,-5.5264168
+1,V8_cross_elig,1,NCT00392756,Examination of Idiopathic Hypogonadotropic Hypogonadism (IHH)and Kallmann Syndrome (KS),2,INSUFFICIENT_EVIDENCE,-2.9919126
+1,V8_cross_elig,2,NCT00223860,Provocative Testing Using LHRH and hCG of the Pituitary-Gonadal Axis in Persons With Spinal Cord Injury.,0,INSUFFICIENT_EVIDENCE,-5.1875353
+1,V8_cross_elig,3,NCT00839319,HOP-3 Manipulation of the Intratesticular Hormonal Milieu With Exogenous Testosterone,0,INSUFFICIENT_EVIDENCE,-5.2146387
+1,V8_cross_elig,4,NCT00287586,Testosterone Replacement in Older Men and Atherosclerosis Progression,1,CONFLICT,-4.2354031
+1,V8_cross_elig,5,NCT00104572,Effects of Aromatase Inhibition Versus Testosterone in Older Men With Low Testosterone: Randomized-Controlled Trial.,1,CONFLICT,-4.2907739
+1,V8_cross_elig,6,NCT00392457,Investigating the Regulation of Reproductive Hormones in Adult Men,0,INSUFFICIENT_EVIDENCE,-5.4842839
+1,V8_cross_elig,7,NCT00064987,Follicle Stimulating Hormone (FSH) to Improve Testicular Development in Men With Hypogonadism,1,NO_DETECTED_CONFLICT,-5.6466198
+1,V8_cross_elig,8,NCT00493961,Studying the Effects of 7 Days of Gonadotropin Releasing Hormone (GnRH) Treatment in Men With Hypogonadism,2,NO_DETECTED_CONFLICT,-5.8155308
+1,V8_cross_elig,9,NCT00240981,TOM: Testosterone in Older Men With Sarcopenia,1,CONFLICT,-4.9517307
+1,V8_cross_elig,10,NCT00351819,Effects of Testosterone Replacement on Pain Sensitivity and Pain Perception,1,NO_DETECTED_CONFLICT,-6.1789184
+1,V8_cross_full,1,NCT00392756,Examination of Idiopathic Hypogonadotropic Hypogonadism (IHH)and Kallmann Syndrome (KS),2,INSUFFICIENT_EVIDENCE,-2.9919126
+1,V8_cross_full,2,NCT00064987,Follicle Stimulating Hormone (FSH) to Improve Testicular Development in Men With Hypogonadism,1,NO_DETECTED_CONFLICT,-5.6466198
+1,V8_cross_full,3,NCT00493961,Studying the Effects of 7 Days of Gonadotropin Releasing Hormone (GnRH) Treatment in Men With Hypogonadism,2,NO_DETECTED_CONFLICT,-5.8155308
+1,V8_cross_full,4,NCT00223860,Provocative Testing Using LHRH and hCG of the Pituitary-Gonadal Axis in Persons With Spinal Cord Injury.,0,INSUFFICIENT_EVIDENCE,-5.1875353
+1,V8_cross_full,5,NCT00287586,Testosterone Replacement in Older Men and Atherosclerosis Progression,1,CONFLICT,-4.2354031
+1,V8_cross_full,6,NCT00839319,HOP-3 Manipulation of the Intratesticular Hormonal Milieu With Exogenous Testosterone,0,INSUFFICIENT_EVIDENCE,-5.2146387
+1,V8_cross_full,7,NCT00240981,TOM: Testosterone in Older Men With Sarcopenia,1,CONFLICT,-4.9517307
+1,V8_cross_full,8,NCT00351819,Effects of Testosterone Replacement on Pain Sensitivity and Pain Perception,1,NO_DETECTED_CONFLICT,-6.1789184
+1,V8_cross_full,9,NCT00392457,Investigating the Regulation of Reproductive Hormones in Adult Men,0,INSUFFICIENT_EVIDENCE,-5.4842839
+1,V8_cross_full,10,NCT00104572,Effects of Aromatase Inhibition Versus Testosterone in Older Men With Low Testosterone: Randomized-Controlled Trial.,1,CONFLICT,-4.2907739
+4,V1_BM25,1,NCT00350896,Safety Study of Thumb Orthoses in Osteoarthritis in the Base of the Thumb (BTOA),2,INSUFFICIENT_EVIDENCE,-6.9500222
+4,V1_BM25,2,NCT00597012,Comparing Knee Cartilage Surgery Versus Standard Physical Therapy in Treating People With a Meniscal Tear and Osteoarthritis,1,INSUFFICIENT_EVIDENCE,-7.4263372
+4,V1_BM25,3,NCT00325845,Synvisc Injections for Lumbar Facet Joint Pain,0,INSUFFICIENT_EVIDENCE,-6.5256929
+4,V1_BM25,4,NCT00726492,An Examination of the Value of Shortwave Diathermy and Hydrotherapy for Patients With Osteoarthritis of Their Knees,2,INSUFFICIENT_EVIDENCE,-6.9358077
+4,V1_BM25,5,NCT00398866,A Study of Hyaluronan for the Treatment of Osteoarthritis in the Thumb,2,INSUFFICIENT_EVIDENCE,-7.1493320
+4,V1_BM25,6,NCT00852917,"A Four-Arm Study Comparing the Analgesic Efficacy and Safety of Tramadol Once a Day 100, 200 and 300 mg Versus Placebo for the Treatment of Pain Due to Osteoarthritis of the Knee (With 7-Day Follow-up)",2,INSUFFICIENT_EVIDENCE,-7.4332180
+4,V1_BM25,7,NCT00832416,"A Four-Arm Study Comparing the Analgesic Efficacy and Safety of Tramadol Once a Day 100, 200 and 300 mg Versus Placebo for the Treatment of Pain Due to Osteoarthritis of the Knee",2,INSUFFICIENT_EVIDENCE,-7.6189122
+4,V1_BM25,8,NCT00597623,Efficacy Study of an Anti-Tumor Necrosis Factor (TNF) Alpha Agent in Patients With Hand Osteoarthritis,2,INSUFFICIENT_EVIDENCE,-6.7966871
+4,V1_BM25,9,NCT00912015,A Comparison of the Analgesic Efficacy and Safety of Once Daily Tramadol OAD Tablets to Twice Daily Tramadol BID for the Treatment of Osteoarthritis of the Knee (Extension Protocol) and Open Label Safety Follow-Up,2,INSUFFICIENT_EVIDENCE,-7.8556662
+4,V1_BM25,10,NCT00049816,Aerobic Exercise Intervention for Knee Osteoarthritis,2,INSUFFICIENT_EVIDENCE,-7.4649563
+4,V4_hard,1,NCT00350896,Safety Study of Thumb Orthoses in Osteoarthritis in the Base of the Thumb (BTOA),2,INSUFFICIENT_EVIDENCE,-6.9500222
+4,V4_hard,2,NCT00597012,Comparing Knee Cartilage Surgery Versus Standard Physical Therapy in Treating People With a Meniscal Tear and Osteoarthritis,1,INSUFFICIENT_EVIDENCE,-7.4263372
+4,V4_hard,3,NCT00325845,Synvisc Injections for Lumbar Facet Joint Pain,0,INSUFFICIENT_EVIDENCE,-6.5256929
+4,V4_hard,4,NCT00726492,An Examination of the Value of Shortwave Diathermy and Hydrotherapy for Patients With Osteoarthritis of Their Knees,2,INSUFFICIENT_EVIDENCE,-6.9358077
+4,V4_hard,5,NCT00398866,A Study of Hyaluronan for the Treatment of Osteoarthritis in the Thumb,2,INSUFFICIENT_EVIDENCE,-7.1493320
+4,V4_hard,6,NCT00852917,"A Four-Arm Study Comparing the Analgesic Efficacy and Safety of Tramadol Once a Day 100, 200 and 300 mg Versus Placebo for the Treatment of Pain Due to Osteoarthritis of the Knee (With 7-Day Follow-up)",2,INSUFFICIENT_EVIDENCE,-7.4332180
+4,V4_hard,7,NCT00832416,"A Four-Arm Study Comparing the Analgesic Efficacy and Safety of Tramadol Once a Day 100, 200 and 300 mg Versus Placebo for the Treatment of Pain Due to Osteoarthritis of the Knee",2,INSUFFICIENT_EVIDENCE,-7.6189122
+4,V4_hard,8,NCT00597623,Efficacy Study of an Anti-Tumor Necrosis Factor (TNF) Alpha Agent in Patients With Hand Osteoarthritis,2,INSUFFICIENT_EVIDENCE,-6.7966871
+4,V4_hard,9,NCT00912015,A Comparison of the Analgesic Efficacy and Safety of Once Daily Tramadol OAD Tablets to Twice Daily Tramadol BID for the Treatment of Osteoarthritis of the Knee (Extension Protocol) and Open Label Safety Follow-Up,2,INSUFFICIENT_EVIDENCE,-7.8556662
+4,V4_hard,10,NCT00049816,Aerobic Exercise Intervention for Knee Osteoarthritis,2,INSUFFICIENT_EVIDENCE,-7.4649563
+4,V8_cross,1,NCT00375947,Study of Effectiveness of Hand Exercises to Treat Symptoms of Hand Osteoarthritis,2,INSUFFICIENT_EVIDENCE,-5.4461470
+4,V8_cross,2,NCT00175188,An RSA and DEXA Study on Migration of Proximal Interphalangeal (PIP) Joint Prostheses of the Hand,2,INSUFFICIENT_EVIDENCE,-6.0241413
+4,V8_cross,3,NCT00325845,Synvisc Injections for Lumbar Facet Joint Pain,0,INSUFFICIENT_EVIDENCE,-6.5256929
+4,V8_cross,4,NCT00377286,Effect of Glucosamine on Joint Structure and Quality of Life (JOG),unjudged,CONFLICT,-6.6231689
+4,V8_cross,5,NCT00403273,Safety and Efficacy of Botulinum Toxin A Injection in Patients With Painful Artificial Knee Arthroplasty (TKA),0,INSUFFICIENT_EVIDENCE,-6.7091727
+4,V8_cross,6,NCT00597623,Efficacy Study of an Anti-Tumor Necrosis Factor (TNF) Alpha Agent in Patients With Hand Osteoarthritis,2,INSUFFICIENT_EVIDENCE,-6.7966871
+4,V8_cross,7,NCT00726492,An Examination of the Value of Shortwave Diathermy and Hydrotherapy for Patients With Osteoarthritis of Their Knees,2,INSUFFICIENT_EVIDENCE,-6.9358077
+4,V8_cross,8,NCT00350896,Safety Study of Thumb Orthoses in Osteoarthritis in the Base of the Thumb (BTOA),2,INSUFFICIENT_EVIDENCE,-6.9500222
+4,V8_cross,9,NCT00505297,"A Longitudinal Study of Osteoarthritis (OA) Disease Progression Measured by MRI, dGEMRIC, and Radiography",2,INSUFFICIENT_EVIDENCE,-7.0303040
+4,V8_cross,10,NCT00154947,Develop Biomarkers for Assessing RA Joint Erosion,unjudged,CONFLICT,-7.0819478
+4,V8_cross_elig,1,NCT00375947,Study of Effectiveness of Hand Exercises to Treat Symptoms of Hand Osteoarthritis,2,INSUFFICIENT_EVIDENCE,-5.4461470
+4,V8_cross_elig,2,NCT00175188,An RSA and DEXA Study on Migration of Proximal Interphalangeal (PIP) Joint Prostheses of the Hand,2,INSUFFICIENT_EVIDENCE,-6.0241413
+4,V8_cross_elig,3,NCT00325845,Synvisc Injections for Lumbar Facet Joint Pain,0,INSUFFICIENT_EVIDENCE,-6.5256929
+4,V8_cross_elig,4,NCT00403273,Safety and Efficacy of Botulinum Toxin A Injection in Patients With Painful Artificial Knee Arthroplasty (TKA),0,INSUFFICIENT_EVIDENCE,-6.7091727
+4,V8_cross_elig,5,NCT00597623,Efficacy Study of an Anti-Tumor Necrosis Factor (TNF) Alpha Agent in Patients With Hand Osteoarthritis,2,INSUFFICIENT_EVIDENCE,-6.7966871
+4,V8_cross_elig,6,NCT00726492,An Examination of the Value of Shortwave Diathermy and Hydrotherapy for Patients With Osteoarthritis of Their Knees,2,INSUFFICIENT_EVIDENCE,-6.9358077
+4,V8_cross_elig,7,NCT00350896,Safety Study of Thumb Orthoses in Osteoarthritis in the Base of the Thumb (BTOA),2,INSUFFICIENT_EVIDENCE,-6.9500222
+4,V8_cross_elig,8,NCT00505297,"A Longitudinal Study of Osteoarthritis (OA) Disease Progression Measured by MRI, dGEMRIC, and Radiography",2,INSUFFICIENT_EVIDENCE,-7.0303040
+4,V8_cross_elig,9,NCT00377286,Effect of Glucosamine on Joint Structure and Quality of Life (JOG),unjudged,CONFLICT,-6.6231689
+4,V8_cross_elig,10,NCT00398866,A Study of Hyaluronan for the Treatment of Osteoarthritis in the Thumb,2,INSUFFICIENT_EVIDENCE,-7.1493320
+4,V8_cross_full,1,NCT00375947,Study of Effectiveness of Hand Exercises to Treat Symptoms of Hand Osteoarthritis,2,INSUFFICIENT_EVIDENCE,-5.4461470
+4,V8_cross_full,2,NCT00350896,Safety Study of Thumb Orthoses in Osteoarthritis in the Base of the Thumb (BTOA),2,INSUFFICIENT_EVIDENCE,-6.9500222
+4,V8_cross_full,3,NCT00325845,Synvisc Injections for Lumbar Facet Joint Pain,0,INSUFFICIENT_EVIDENCE,-6.5256929
+4,V8_cross_full,4,NCT00175188,An RSA and DEXA Study on Migration of Proximal Interphalangeal (PIP) Joint Prostheses of the Hand,2,INSUFFICIENT_EVIDENCE,-6.0241413
+4,V8_cross_full,5,NCT00726492,An Examination of the Value of Shortwave Diathermy and Hydrotherapy for Patients With Osteoarthritis of Their Knees,2,INSUFFICIENT_EVIDENCE,-6.9358077
+4,V8_cross_full,6,NCT00597012,Comparing Knee Cartilage Surgery Versus Standard Physical Therapy in Treating People With a Meniscal Tear and Osteoarthritis,1,INSUFFICIENT_EVIDENCE,-7.4263372
+4,V8_cross_full,7,NCT00597623,Efficacy Study of an Anti-Tumor Necrosis Factor (TNF) Alpha Agent in Patients With Hand Osteoarthritis,2,INSUFFICIENT_EVIDENCE,-6.7966871
+4,V8_cross_full,8,NCT00398866,A Study of Hyaluronan for the Treatment of Osteoarthritis in the Thumb,2,INSUFFICIENT_EVIDENCE,-7.1493320
+4,V8_cross_full,9,NCT00403273,Safety and Efficacy of Botulinum Toxin A Injection in Patients With Painful Artificial Knee Arthroplasty (TKA),0,INSUFFICIENT_EVIDENCE,-6.7091727
+4,V8_cross_full,10,NCT00852917,"A Four-Arm Study Comparing the Analgesic Efficacy and Safety of Tramadol Once a Day 100, 200 and 300 mg Versus Placebo for the Treatment of Pain Due to Osteoarthritis of the Knee (With 7-Day Follow-up)",2,INSUFFICIENT_EVIDENCE,-7.4332180
+22,V1_BM25,1,NCT00220584,An Open-Label Trial of Donepezil in Fragile X Syndrome,2,INSUFFICIENT_EVIDENCE,-7.7195425
+22,V1_BM25,2,NCT00013559,Natural History Study of Smith-Magenis Syndrome,0,INSUFFICIENT_EVIDENCE,-8.8032284
+22,V1_BM25,3,NCT00879502,Examining Physiology and Brain Function in People With the Fragile X Premutation,1,CONFLICT,-7.9734302
+22,V1_BM25,4,NCT00858689,Add-on Pilot Trial of Minocycline to Treat Fragile X Syndrome,2,INSUFFICIENT_EVIDENCE,-7.9668131
+22,V1_BM25,5,NCT00338611,Convergence Insufficiency Treatment Trial (CITT),unjudged,INSUFFICIENT_EVIDENCE,-8.9831257
+22,V1_BM25,6,NCT00713635,Prenatal Effects of Congenital Heart Disease (CHD) on Neurodevelopmental Outcome,0,INSUFFICIENT_EVIDENCE,-9.0502491
+22,V1_BM25,7,NCT00718341,"Efficacy, Safety and Tolerability of AFQ056 in Fragile X Patients",2,CONFLICT,-8.9764853
+22,V1_BM25,8,NCT00691223,Study of Selected X-linked Disorders: Goltz Syndrome,0,INSUFFICIENT_EVIDENCE,-8.5766611
+22,V1_BM25,9,NCT00061412,Comprehensive Program to Improve Reading and Writing Skills in At-Risk and Dyslexic Children,unjudged,INSUFFICIENT_EVIDENCE,-8.0294132
+22,V1_BM25,10,NCT00005357,Pulmonary Hypertension--Mechanisms and Family Registry,0,INSUFFICIENT_EVIDENCE,-9.3726749
+22,V4_hard,1,NCT00220584,An Open-Label Trial of Donepezil in Fragile X Syndrome,2,INSUFFICIENT_EVIDENCE,-7.7195425
+22,V4_hard,2,NCT00013559,Natural History Study of Smith-Magenis Syndrome,0,INSUFFICIENT_EVIDENCE,-8.8032284
+22,V4_hard,3,NCT00858689,Add-on Pilot Trial of Minocycline to Treat Fragile X Syndrome,2,INSUFFICIENT_EVIDENCE,-7.9668131
+22,V4_hard,4,NCT00338611,Convergence Insufficiency Treatment Trial (CITT),unjudged,INSUFFICIENT_EVIDENCE,-8.9831257
+22,V4_hard,5,NCT00713635,Prenatal Effects of Congenital Heart Disease (CHD) on Neurodevelopmental Outcome,0,INSUFFICIENT_EVIDENCE,-9.0502491
+22,V4_hard,6,NCT00691223,Study of Selected X-linked Disorders: Goltz Syndrome,0,INSUFFICIENT_EVIDENCE,-8.5766611
+22,V4_hard,7,NCT00061412,Comprehensive Program to Improve Reading and Writing Skills in At-Risk and Dyslexic Children,unjudged,INSUFFICIENT_EVIDENCE,-8.0294132
+22,V4_hard,8,NCT00005357,Pulmonary Hypertension--Mechanisms and Family Registry,0,INSUFFICIENT_EVIDENCE,-9.3726749
+22,V4_hard,9,NCT00078091,Genetics and Clinical Characteristics of Bardet-Biedl Syndrome,unjudged,INSUFFICIENT_EVIDENCE,-8.9803953
+22,V4_hard,10,NCT00246792,Enhancing Self-Understanding and Social Integration of Middle School Students With Learning Disabilities,unjudged,INSUFFICIENT_EVIDENCE,-7.5121393
+22,V8_cross,1,NCT00597948,Healthy Lifestyles for People With Intellectual Disabilities,1,CONFLICT,-6.5885139
+22,V8_cross,2,NCT00341224,Steppin' Up: Positive Youth Development Program,unjudged,INSUFFICIENT_EVIDENCE,-6.9371138
+22,V8_cross,3,NCT00758108,Characterization of WAGR Syndrome and Other Chromosome 11 Gene Deletions,0,INSUFFICIENT_EVIDENCE,-7.0198193
+22,V8_cross,4,NCT00064792,Simvastatin Therapy in Smith-Lemli-Opitz Syndrome,unjudged,INSUFFICIENT_EVIDENCE,-7.3162622
+22,V8_cross,5,NCT00246792,Enhancing Self-Understanding and Social Integration of Middle School Students With Learning Disabilities,unjudged,INSUFFICIENT_EVIDENCE,-7.5121393
+22,V8_cross,6,NCT00220584,An Open-Label Trial of Donepezil in Fragile X Syndrome,2,INSUFFICIENT_EVIDENCE,-7.7195425
+22,V8_cross,7,NCT00250354,"A Study of the Safety and Effectiveness of Risperidone for the Treatment of Conduct Disorder and Other Disruptive Behavior Disorders in Children Ages 5 to 12 With Mild, Moderate, or Borderline Mental Retardation",unjudged,CONFLICT,-7.7615747
+22,V8_cross,8,NCT00001246,"Brain Imaging of Childhood Onset Psychiatric Disorders, Endocrine Disorders and Healthy Volunteers",1,INSUFFICIENT_EVIDENCE,-7.8363066
+22,V8_cross,9,NCT00001721,Study of Smith-Lemli-Opitz Syndrome,0,INSUFFICIENT_EVIDENCE,-7.8492241
+22,V8_cross,10,NCT00612690,School-Based Mental Health Services for Urban Children,unjudged,CONFLICT,-7.9150448
+22,V8_cross_elig,1,NCT00341224,Steppin' Up: Positive Youth Development Program,unjudged,INSUFFICIENT_EVIDENCE,-6.9371138
+22,V8_cross_elig,2,NCT00758108,Characterization of WAGR Syndrome and Other Chromosome 11 Gene Deletions,0,INSUFFICIENT_EVIDENCE,-7.0198193
+22,V8_cross_elig,3,NCT00597948,Healthy Lifestyles for People With Intellectual Disabilities,1,CONFLICT,-6.5885139
+22,V8_cross_elig,4,NCT00064792,Simvastatin Therapy in Smith-Lemli-Opitz Syndrome,unjudged,INSUFFICIENT_EVIDENCE,-7.3162622
+22,V8_cross_elig,5,NCT00246792,Enhancing Self-Understanding and Social Integration of Middle School Students With Learning Disabilities,unjudged,INSUFFICIENT_EVIDENCE,-7.5121393
+22,V8_cross_elig,6,NCT00220584,An Open-Label Trial of Donepezil in Fragile X Syndrome,2,INSUFFICIENT_EVIDENCE,-7.7195425
+22,V8_cross_elig,7,NCT00001246,"Brain Imaging of Childhood Onset Psychiatric Disorders, Endocrine Disorders and Healthy Volunteers",1,INSUFFICIENT_EVIDENCE,-7.8363066
+22,V8_cross_elig,8,NCT00001721,Study of Smith-Lemli-Opitz Syndrome,0,INSUFFICIENT_EVIDENCE,-7.8492241
+22,V8_cross_elig,9,NCT00001639,Evaluation of Patients With Unresolved Chromosome Abnormalities,0,INSUFFICIENT_EVIDENCE,-7.9492016
+22,V8_cross_elig,10,NCT00858689,Add-on Pilot Trial of Minocycline to Treat Fragile X Syndrome,2,INSUFFICIENT_EVIDENCE,-7.9668131
+22,V8_cross_full,1,NCT00220584,An Open-Label Trial of Donepezil in Fragile X Syndrome,2,INSUFFICIENT_EVIDENCE,-7.7195425
+22,V8_cross_full,2,NCT00758108,Characterization of WAGR Syndrome and Other Chromosome 11 Gene Deletions,0,INSUFFICIENT_EVIDENCE,-7.0198193
+22,V8_cross_full,3,NCT00341224,Steppin' Up: Positive Youth Development Program,unjudged,INSUFFICIENT_EVIDENCE,-6.9371138
+22,V8_cross_full,4,NCT00246792,Enhancing Self-Understanding and Social Integration of Middle School Students With Learning Disabilities,unjudged,INSUFFICIENT_EVIDENCE,-7.5121393
+22,V8_cross_full,5,NCT00597948,Healthy Lifestyles for People With Intellectual Disabilities,1,CONFLICT,-6.5885139
+22,V8_cross_full,6,NCT00858689,Add-on Pilot Trial of Minocycline to Treat Fragile X Syndrome,2,INSUFFICIENT_EVIDENCE,-7.9668131
+22,V8_cross_full,7,NCT00064792,Simvastatin Therapy in Smith-Lemli-Opitz Syndrome,unjudged,INSUFFICIENT_EVIDENCE,-7.3162622
+22,V8_cross_full,8,NCT00061412,Comprehensive Program to Improve Reading and Writing Skills in At-Risk and Dyslexic Children,unjudged,INSUFFICIENT_EVIDENCE,-8.0294132
+22,V8_cross_full,9,NCT00001639,Evaluation of Patients With Unresolved Chromosome Abnormalities,0,INSUFFICIENT_EVIDENCE,-7.9492016
+22,V8_cross_full,10,NCT00001246,"Brain Imaging of Childhood Onset Psychiatric Disorders, Endocrine Disorders and Healthy Volunteers",1,INSUFFICIENT_EVIDENCE,-7.8363066
+34,V1_BM25,1,NCT00130949,ALGRX 4975 in the Treatment of Tennis Elbow,1,CONFLICT,-6.1021109
+34,V1_BM25,2,NCT00119704,Treatment of Tennis Elbow With Botulinum Toxin,1,CONFLICT,-5.1243396
+34,V1_BM25,3,NCT00975442,Effects of Eccentric Training for Patients With Lateral Epicondylalgia,0,CONFLICT,-5.0438690
+34,V1_BM25,4,NCT00110318,Trial of Physiotherapy and Corticosteroid Injections in Lateral Epicondylalgia,2,CONFLICT,-4.8309584
+34,V1_BM25,5,NCT00438672,Corticosteroid Injection for Common Upper Extremity Problems,1,CONFLICT,-4.1497622
+34,V1_BM25,6,NCT00160303,Efficacy Study of Prolotherapy vs Corticosteroid for Tennis Elbow,0,CONFLICT,-5.0600038
+34,V1_BM25,7,NCT00930709,Botulinum Toxin Versus Active Strength Training in the Treatment of Lateral Epicondylitis,1,CONFLICT,-5.2860818
+34,V1_BM25,8,NCT00631501,Doxycycline for Lateral Epicondylalgia - RCT,1,CONFLICT,-4.6735311
+34,V1_BM25,9,NCT00395616,Comparison Between Type A Botulinum Toxin Injection and Corticosteroid Injection in the Treatment of Tennis Elbow,0,CONFLICT,-6.4124289
+34,V1_BM25,10,NCT00888225,Tennis Elbow Trial,0,CONFLICT,-4.8176818
+34,V4_hard,1,NCT00871208,Trial of Treatment of Atopic Dermatitis With Concurrent Altabax® and Topical Low-Potency Corticosteroids Versus Low-Potency Corticosteroid Mono-therapy,unjudged,INSUFFICIENT_EVIDENCE,-7.8205180
+34,V4_hard,2,NCT00631020,"Youth Smoking Cessation: Therapy +/- ""The Patch""",unjudged,INSUFFICIENT_EVIDENCE,-9.7682247
+34,V4_hard,3,NCT00130949,ALGRX 4975 in the Treatment of Tennis Elbow,1,CONFLICT,-6.1021109
+34,V4_hard,4,NCT00119704,Treatment of Tennis Elbow With Botulinum Toxin,1,CONFLICT,-5.1243396
+34,V4_hard,5,NCT00975442,Effects of Eccentric Training for Patients With Lateral Epicondylalgia,0,CONFLICT,-5.0438690
+34,V4_hard,6,NCT00110318,Trial of Physiotherapy and Corticosteroid Injections in Lateral Epicondylalgia,2,CONFLICT,-4.8309584
+34,V4_hard,7,NCT00438672,Corticosteroid Injection for Common Upper Extremity Problems,1,CONFLICT,-4.1497622
+34,V4_hard,8,NCT00160303,Efficacy Study of Prolotherapy vs Corticosteroid for Tennis Elbow,0,CONFLICT,-5.0600038
+34,V4_hard,9,NCT00930709,Botulinum Toxin Versus Active Strength Training in the Treatment of Lateral Epicondylitis,1,CONFLICT,-5.2860818
+34,V4_hard,10,NCT00631501,Doxycycline for Lateral Epicondylalgia - RCT,1,CONFLICT,-4.6735311
+34,V8_cross,1,NCT00438672,Corticosteroid Injection for Common Upper Extremity Problems,1,CONFLICT,-4.1497622
+34,V8_cross,2,NCT00674622,Prolotherapy for the Treatment of Chronic Lateral Epicondylitis,0,CONFLICT,-4.3900771
+34,V8_cross,3,NCT00725023,Use of TPD Heat Lamp for Tennis Elbow Pain - a Randomized-controlled Trial,1,CONFLICT,-4.4116964
+34,V8_cross,4,NCT00554476,Comparison of Two Combined Therapeutic Methods for Treatment of Lateral Epicondylitis,0,CONFLICT,-4.5745749
+34,V8_cross,5,NCT00631501,Doxycycline for Lateral Epicondylalgia - RCT,1,CONFLICT,-4.6735311
+34,V8_cross,6,NCT00888225,Tennis Elbow Trial,0,CONFLICT,-4.8176818
+34,V8_cross,7,NCT00110318,Trial of Physiotherapy and Corticosteroid Injections in Lateral Epicondylalgia,2,CONFLICT,-4.8309584
+34,V8_cross,8,NCT00826462,Treatment Study of Steroid Injection and Physical Therapy for Acute Lateral Epicondylitis,1,CONFLICT,-4.9042654
+34,V8_cross,9,NCT00794976,Dexamethasone Iontophoretic Patch for the Treatment of Pain Associated With Lateral Epicondylitis,0,CONFLICT,-5.0417295
+34,V8_cross,10,NCT00975442,Effects of Eccentric Training for Patients With Lateral Epicondylalgia,0,CONFLICT,-5.0438690
+34,V8_cross_elig,1,NCT00438672,Corticosteroid Injection for Common Upper Extremity Problems,1,CONFLICT,-4.1497622
+34,V8_cross_elig,2,NCT00674622,Prolotherapy for the Treatment of Chronic Lateral Epicondylitis,0,CONFLICT,-4.3900771
+34,V8_cross_elig,3,NCT00725023,Use of TPD Heat Lamp for Tennis Elbow Pain - a Randomized-controlled Trial,1,CONFLICT,-4.4116964
+34,V8_cross_elig,4,NCT00554476,Comparison of Two Combined Therapeutic Methods for Treatment of Lateral Epicondylitis,0,CONFLICT,-4.5745749
+34,V8_cross_elig,5,NCT00631501,Doxycycline for Lateral Epicondylalgia - RCT,1,CONFLICT,-4.6735311
+34,V8_cross_elig,6,NCT00888225,Tennis Elbow Trial,0,CONFLICT,-4.8176818
+34,V8_cross_elig,7,NCT00110318,Trial of Physiotherapy and Corticosteroid Injections in Lateral Epicondylalgia,2,CONFLICT,-4.8309584
+34,V8_cross_elig,8,NCT00826462,Treatment Study of Steroid Injection and Physical Therapy for Acute Lateral Epicondylitis,1,CONFLICT,-4.9042654
+34,V8_cross_elig,9,NCT00794976,Dexamethasone Iontophoretic Patch for the Treatment of Pain Associated With Lateral Epicondylitis,0,CONFLICT,-5.0417295
+34,V8_cross_elig,10,NCT00975442,Effects of Eccentric Training for Patients With Lateral Epicondylalgia,0,CONFLICT,-5.0438690
+34,V8_cross_full,1,NCT00438672,Corticosteroid Injection for Common Upper Extremity Problems,1,CONFLICT,-4.1497622
+34,V8_cross_full,2,NCT00119704,Treatment of Tennis Elbow With Botulinum Toxin,1,CONFLICT,-5.1243396
+34,V8_cross_full,3,NCT00975442,Effects of Eccentric Training for Patients With Lateral Epicondylalgia,0,CONFLICT,-5.0438690
+34,V8_cross_full,4,NCT00110318,Trial of Physiotherapy and Corticosteroid Injections in Lateral Epicondylalgia,2,CONFLICT,-4.8309584
+34,V8_cross_full,5,NCT00130949,ALGRX 4975 in the Treatment of Tennis Elbow,1,CONFLICT,-6.1021109
+34,V8_cross_full,6,NCT00160303,Efficacy Study of Prolotherapy vs Corticosteroid for Tennis Elbow,0,CONFLICT,-5.0600038
+34,V8_cross_full,7,NCT00631501,Doxycycline for Lateral Epicondylalgia - RCT,1,CONFLICT,-4.6735311
+34,V8_cross_full,8,NCT00725023,Use of TPD Heat Lamp for Tennis Elbow Pain - a Randomized-controlled Trial,1,CONFLICT,-4.4116964
+34,V8_cross_full,9,NCT00930709,Botulinum Toxin Versus Active Strength Training in the Treatment of Lateral Epicondylitis,1,CONFLICT,-5.2860818
+34,V8_cross_full,10,NCT00888225,Tennis Elbow Trial,0,CONFLICT,-4.8176818
+48,V1_BM25,1,NCT00452062,Dexamethasone and the Prevention of Post-Extubation Airway Obstruction in Adults,unjudged,INSUFFICIENT_EVIDENCE,-8.0170031
+48,V1_BM25,2,NCT00680628,Clot Dissolving Treatment for Blood Clots in the Lungs,unjudged,INSUFFICIENT_EVIDENCE,-8.2988529
+48,V1_BM25,3,NCT00947193,Study of Ataluren (PTC124) in Hemophilia A and B,2,INSUFFICIENT_EVIDENCE,-6.3961344
+48,V1_BM25,4,NCT00629837,Pharmacokinetics and Safety of a Single Intravenous Infusion of BAY 79-4980,2,INSUFFICIENT_EVIDENCE,-7.4106617
+48,V1_BM25,5,NCT00678912,Weaning Children From Mechanical Ventilation:Computer-driven System Versus Usual Care,unjudged,CONFLICT,-8.0839157
+48,V1_BM25,6,NCT00424671,Effect of Moderate Hepatic Impairment on the Pharmacokinetics and Metabolism of a Single Dose of Licarbazepine,1,INSUFFICIENT_EVIDENCE,-8.6894636
+48,V1_BM25,7,NCT00416702,Safety and Pharmacokinetics of Indacaterol in Healthy Subjects and Those With Impaired Liver Function,unjudged,INSUFFICIENT_EVIDENCE,-8.3651714
+48,V1_BM25,8,NCT00624416,Association of Beta-2 Adrenergic Agonist and Corticosteroid Injection in the Treatment of Lipomas,2,INSUFFICIENT_EVIDENCE,-8.4451809
+48,V1_BM25,9,NCT00487825,Safety and Efficacy of Intravenous ACZ885 and Oral Methotrexate Therapy in Patients With Early Rheumatoid Arthritis,0,INSUFFICIENT_EVIDENCE,-8.3484049
+48,V1_BM25,10,NCT00606060,BAY14-2222 Continuous Infusion in Surgeries,1,INSUFFICIENT_EVIDENCE,-7.2722530
+48,V4_hard,1,NCT00452062,Dexamethasone and the Prevention of Post-Extubation Airway Obstruction in Adults,unjudged,INSUFFICIENT_EVIDENCE,-8.0170031
+48,V4_hard,2,NCT00680628,Clot Dissolving Treatment for Blood Clots in the Lungs,unjudged,INSUFFICIENT_EVIDENCE,-8.2988529
+48,V4_hard,3,NCT00947193,Study of Ataluren (PTC124) in Hemophilia A and B,2,INSUFFICIENT_EVIDENCE,-6.3961344
+48,V4_hard,4,NCT00629837,Pharmacokinetics and Safety of a Single Intravenous Infusion of BAY 79-4980,2,INSUFFICIENT_EVIDENCE,-7.4106617
+48,V4_hard,5,NCT00424671,Effect of Moderate Hepatic Impairment on the Pharmacokinetics and Metabolism of a Single Dose of Licarbazepine,1,INSUFFICIENT_EVIDENCE,-8.6894636
+48,V4_hard,6,NCT00416702,Safety and Pharmacokinetics of Indacaterol in Healthy Subjects and Those With Impaired Liver Function,unjudged,INSUFFICIENT_EVIDENCE,-8.3651714
+48,V4_hard,7,NCT00624416,Association of Beta-2 Adrenergic Agonist and Corticosteroid Injection in the Treatment of Lipomas,2,INSUFFICIENT_EVIDENCE,-8.4451809
+48,V4_hard,8,NCT00487825,Safety and Efficacy of Intravenous ACZ885 and Oral Methotrexate Therapy in Patients With Early Rheumatoid Arthritis,0,INSUFFICIENT_EVIDENCE,-8.3484049
+48,V4_hard,9,NCT00606060,BAY14-2222 Continuous Infusion in Surgeries,1,INSUFFICIENT_EVIDENCE,-7.2722530
+48,V4_hard,10,NCT00623480,Trial to Evaluate the Effect of Secondary Prophylaxis With rFVIII Therapy in Severe Hemophilia A Adult and/or Adolescent Subjects Compared to That of Episodic Treatment,1,INSUFFICIENT_EVIDENCE,-6.4256992
+48,V8_cross,1,NCT00947193,Study of Ataluren (PTC124) in Hemophilia A and B,2,INSUFFICIENT_EVIDENCE,-6.3961344
+48,V8_cross,2,NCT00623480,Trial to Evaluate the Effect of Secondary Prophylaxis With rFVIII Therapy in Severe Hemophilia A Adult and/or Adolescent Subjects Compared to That of Episodic Treatment,1,INSUFFICIENT_EVIDENCE,-6.4256992
+48,V8_cross,3,NCT00623727,BAY79-4980 Compared to rFVIII-FS in Previously Treated Patients With Severe Hemophilia A,1,INSUFFICIENT_EVIDENCE,-6.7033176
+48,V8_cross,4,NCT00077818,Enoxaparin Versus Unfractionated Heparin in Subjects Who Present to the Emergency Department With Acute Coronary Syndrome (RESCUE),unjudged,INSUFFICIENT_EVIDENCE,-6.9150257
+48,V8_cross,5,NCT00606060,BAY14-2222 Continuous Infusion in Surgeries,1,INSUFFICIENT_EVIDENCE,-7.2722530
+48,V8_cross,6,NCT00629837,Pharmacokinetics and Safety of a Single Intravenous Infusion of BAY 79-4980,2,INSUFFICIENT_EVIDENCE,-7.4106617
+48,V8_cross,7,NCT00194974,Treatment Targets for Chronic Hypertension in Pregnancy,unjudged,CONFLICT,-7.4476357
+48,V8_cross,8,NCT00277875,STRETCH Study: Effect of Distensibility on Endothelial-Dependent Vasoreactivity in Patients With ISH,unjudged,CONFLICT,-7.7308474
+48,V8_cross,9,NCT00043784,SYNERGY: Open Study of Enoxaparin Versus Unfractionated Heparin in Patients With Acute Coronary Syndromes,unjudged,INSUFFICIENT_EVIDENCE,-7.9267550
+48,V8_cross,10,NCT00452062,Dexamethasone and the Prevention of Post-Extubation Airway Obstruction in Adults,unjudged,INSUFFICIENT_EVIDENCE,-8.0170031
+48,V8_cross_elig,1,NCT00947193,Study of Ataluren (PTC124) in Hemophilia A and B,2,INSUFFICIENT_EVIDENCE,-6.3961344
+48,V8_cross_elig,2,NCT00623480,Trial to Evaluate the Effect of Secondary Prophylaxis With rFVIII Therapy in Severe Hemophilia A Adult and/or Adolescent Subjects Compared to That of Episodic Treatment,1,INSUFFICIENT_EVIDENCE,-6.4256992
+48,V8_cross_elig,3,NCT00623727,BAY79-4980 Compared to rFVIII-FS in Previously Treated Patients With Severe Hemophilia A,1,INSUFFICIENT_EVIDENCE,-6.7033176
+48,V8_cross_elig,4,NCT00077818,Enoxaparin Versus Unfractionated Heparin in Subjects Who Present to the Emergency Department With Acute Coronary Syndrome (RESCUE),unjudged,INSUFFICIENT_EVIDENCE,-6.9150257
+48,V8_cross_elig,5,NCT00606060,BAY14-2222 Continuous Infusion in Surgeries,1,INSUFFICIENT_EVIDENCE,-7.2722530
+48,V8_cross_elig,6,NCT00629837,Pharmacokinetics and Safety of a Single Intravenous Infusion of BAY 79-4980,2,INSUFFICIENT_EVIDENCE,-7.4106617
+48,V8_cross_elig,7,NCT00043784,SYNERGY: Open Study of Enoxaparin Versus Unfractionated Heparin in Patients With Acute Coronary Syndromes,unjudged,INSUFFICIENT_EVIDENCE,-7.9267550
+48,V8_cross_elig,8,NCT00452062,Dexamethasone and the Prevention of Post-Extubation Airway Obstruction in Adults,unjudged,INSUFFICIENT_EVIDENCE,-8.0170031
+48,V8_cross_elig,9,NCT00194974,Treatment Targets for Chronic Hypertension in Pregnancy,unjudged,CONFLICT,-7.4476357
+48,V8_cross_elig,10,NCT00680628,Clot Dissolving Treatment for Blood Clots in the Lungs,unjudged,INSUFFICIENT_EVIDENCE,-8.2988529
+48,V8_cross_full,1,NCT00947193,Study of Ataluren (PTC124) in Hemophilia A and B,2,INSUFFICIENT_EVIDENCE,-6.3961344
+48,V8_cross_full,2,NCT00623480,Trial to Evaluate the Effect of Secondary Prophylaxis With rFVIII Therapy in Severe Hemophilia A Adult and/or Adolescent Subjects Compared to That of Episodic Treatment,1,INSUFFICIENT_EVIDENCE,-6.4256992
+48,V8_cross_full,3,NCT00629837,Pharmacokinetics and Safety of a Single Intravenous Infusion of BAY 79-4980,2,INSUFFICIENT_EVIDENCE,-7.4106617
+48,V8_cross_full,4,NCT00452062,Dexamethasone and the Prevention of Post-Extubation Airway Obstruction in Adults,unjudged,INSUFFICIENT_EVIDENCE,-8.0170031
+48,V8_cross_full,5,NCT00680628,Clot Dissolving Treatment for Blood Clots in the Lungs,unjudged,INSUFFICIENT_EVIDENCE,-8.2988529
+48,V8_cross_full,6,NCT00606060,BAY14-2222 Continuous Infusion in Surgeries,1,INSUFFICIENT_EVIDENCE,-7.2722530
+48,V8_cross_full,7,NCT00077818,Enoxaparin Versus Unfractionated Heparin in Subjects Who Present to the Emergency Department With Acute Coronary Syndrome (RESCUE),unjudged,INSUFFICIENT_EVIDENCE,-6.9150257
+48,V8_cross_full,8,NCT00623727,BAY79-4980 Compared to rFVIII-FS in Previously Treated Patients With Severe Hemophilia A,1,INSUFFICIENT_EVIDENCE,-6.7033176
+48,V8_cross_full,9,NCT00043784,SYNERGY: Open Study of Enoxaparin Versus Unfractionated Heparin in Patients With Acute Coronary Syndromes,unjudged,INSUFFICIENT_EVIDENCE,-7.9267550
+48,V8_cross_full,10,NCT00416702,Safety and Pharmacokinetics of Indacaterol in Healthy Subjects and Those With Impaired Liver Function,unjudged,INSUFFICIENT_EVIDENCE,-8.3651714
