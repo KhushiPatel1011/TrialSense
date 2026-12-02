@@ -1,0 +1,271 @@
+topic_id,method,rank,nct_id,title,screening_status,trec_grade,bm25_score,v5_relevance_score,v5_final_score
+1,V1,1,NCT00064987,Follicle Stimulating Hormone (FSH) to Improve Testicular Development in Men With Hypogonadism,NO_DETECTED_CONFLICT,1,-55.58462654141425,,
+1,V1,2,NCT00493961,Studying the Effects of 7 Days of Gonadotropin Releasing Hormone (GnRH) Treatment in Men With Hypogonadism,NO_DETECTED_CONFLICT,2,-49.20886068896047,,
+1,V1,3,NCT00240981,TOM: Testosterone in Older Men With Sarcopenia,CONFLICT,1,-46.75177719728257,,
+1,V1,4,NCT00183040,HORMA: Hormonal Regulators of Muscle and Metabolism in Aging,CONFLICT,1,-45.90372226204131,,
+1,V1,5,NCT00287586,Testosterone Replacement in Older Men and Atherosclerosis Progression,CONFLICT,1,-44.745750054575986,,
+1,V1,6,NCT00340665,Study of Infant Diets on Estrogen Activity and Development,CONFLICT,0,-44.28395965693999,,
+1,V1,7,NCT00392756,Examination of Idiopathic Hypogonadotropic Hypogonadism (IHH)and Kallmann Syndrome (KS),INSUFFICIENT_EVIDENCE,2,-43.90675106803848,,
+1,V1,8,NCT00494208,TDSM- Testosterone Dose Response in Surgically Menopausal Women,CONFLICT,1,-43.576890255782274,,
+1,V1,9,NCT00930007,Sleep-wake Changes of Luteinizing Hormone Frequency in Pubertal Girls With and Without High Testosterone,CONFLICT,1,-43.534792152548945,,
+1,V1,10,NCT00223860,Provocative Testing Using LHRH and hCG of the Pituitary-Gonadal Axis in Persons With Spinal Cord Injury.,INSUFFICIENT_EVIDENCE,0,-43.324666617812674,,
+1,V4,1,NCT00064987,Follicle Stimulating Hormone (FSH) to Improve Testicular Development in Men With Hypogonadism,NO_DETECTED_CONFLICT,1,-55.58462654141425,,
+1,V4,2,NCT00493961,Studying the Effects of 7 Days of Gonadotropin Releasing Hormone (GnRH) Treatment in Men With Hypogonadism,NO_DETECTED_CONFLICT,2,-49.20886068896047,,
+1,V4,3,NCT00392756,Examination of Idiopathic Hypogonadotropic Hypogonadism (IHH)and Kallmann Syndrome (KS),INSUFFICIENT_EVIDENCE,2,-43.90675106803848,,
+1,V4,4,NCT00223860,Provocative Testing Using LHRH and hCG of the Pituitary-Gonadal Axis in Persons With Spinal Cord Injury.,INSUFFICIENT_EVIDENCE,0,-43.324666617812674,,
+1,V4,5,NCT00351819,Effects of Testosterone Replacement on Pain Sensitivity and Pain Perception,NO_DETECTED_CONFLICT,1,-43.15017931312804,,
+1,V4,6,NCT00421460,The Therapy of Nebido as Mono or in Combination With PDE-5 Inhibitors in Hypogonadal Patients With Erectile Dysfunction,INSUFFICIENT_EVIDENCE,2,-40.99946147349844,,
+1,V4,7,NCT00729859,CEP-1 Hormonal Regulation of Circulating Endothelial Progenitor Cells and HDL-C in Men,INSUFFICIENT_EVIDENCE,0,-40.94630513887557,,
+1,V4,8,NCT00839319,HOP-3 Manipulation of the Intratesticular Hormonal Milieu With Exogenous Testosterone,INSUFFICIENT_EVIDENCE,0,-40.12779589672374,,
+1,V4,9,NCT00975650,Efficacy and Tolerability of an Intra-Nasal Testosterone Product,INSUFFICIENT_EVIDENCE,1,-39.64225909315669,,
+1,V4,10,NCT00378690,A Phase IIIb Study of Intermittent Versus Continuous Hormone Deprivation Treatment With ELIGARD,INSUFFICIENT_EVIDENCE,0,-39.224003837843576,,
+1,V5_lambda_0.00,1,NCT00064987,Follicle Stimulating Hormone (FSH) to Improve Testicular Development in Men With Hypogonadism,NO_DETECTED_CONFLICT,1,-55.58462654141425,1.0,1.0
+1,V5_lambda_0.00,2,NCT00493961,Studying the Effects of 7 Days of Gonadotropin Releasing Hormone (GnRH) Treatment in Men With Hypogonadism,NO_DETECTED_CONFLICT,2,-49.20886068896047,0.6325686210344764,0.6325686210344764
+1,V5_lambda_0.00,3,NCT00240981,TOM: Testosterone in Older Men With Sarcopenia,CONFLICT,1,-46.75177719728257,0.4909684436639134,0.4909684436639134
+1,V5_lambda_0.00,4,NCT00183040,HORMA: Hormonal Regulators of Muscle and Metabolism in Aging,CONFLICT,1,-45.90372226204131,0.4420955707408449,0.4420955707408449
+1,V5_lambda_0.00,5,NCT00287586,Testosterone Replacement in Older Men and Atherosclerosis Progression,CONFLICT,1,-44.745750054575986,0.37536236019971625,0.37536236019971625
+1,V5_lambda_0.00,6,NCT00340665,Study of Infant Diets on Estrogen Activity and Development,CONFLICT,0,-44.28395965693999,0.3487496698150578,0.3487496698150578
+1,V5_lambda_0.00,7,NCT00392756,Examination of Idiopathic Hypogonadotropic Hypogonadism (IHH)and Kallmann Syndrome (KS),INSUFFICIENT_EVIDENCE,2,-43.90675106803848,0.3270113759088629,0.3270113759088629
+1,V5_lambda_0.00,8,NCT00494208,TDSM- Testosterone Dose Response in Surgically Menopausal Women,CONFLICT,1,-43.576890255782274,0.3080017046130859,0.3080017046130859
+1,V5_lambda_0.00,9,NCT00930007,Sleep-wake Changes of Luteinizing Hormone Frequency in Pubertal Girls With and Without High Testosterone,CONFLICT,1,-43.534792152548945,0.3055756173820277,0.3055756173820277
+1,V5_lambda_0.00,10,NCT00223860,Provocative Testing Using LHRH and hCG of the Pituitary-Gonadal Axis in Persons With Spinal Cord Injury.,INSUFFICIENT_EVIDENCE,0,-43.324666617812674,0.2934662148771816,0.2934662148771816
+1,V5_lambda_0.05,1,NCT00064987,Follicle Stimulating Hormone (FSH) to Improve Testicular Development in Men With Hypogonadism,NO_DETECTED_CONFLICT,1,-55.58462654141425,1.0,1.0
+1,V5_lambda_0.05,2,NCT00493961,Studying the Effects of 7 Days of Gonadotropin Releasing Hormone (GnRH) Treatment in Men With Hypogonadism,NO_DETECTED_CONFLICT,2,-49.20886068896047,0.6325686210344764,0.6325686210344764
+1,V5_lambda_0.05,3,NCT00240981,TOM: Testosterone in Older Men With Sarcopenia,CONFLICT,1,-46.75177719728257,0.4909684436639134,0.4409684436639134
+1,V5_lambda_0.05,4,NCT00183040,HORMA: Hormonal Regulators of Muscle and Metabolism in Aging,CONFLICT,1,-45.90372226204131,0.4420955707408449,0.3920955707408449
+1,V5_lambda_0.05,5,NCT00392756,Examination of Idiopathic Hypogonadotropic Hypogonadism (IHH)and Kallmann Syndrome (KS),INSUFFICIENT_EVIDENCE,2,-43.90675106803848,0.3270113759088629,0.3270113759088629
+1,V5_lambda_0.05,6,NCT00287586,Testosterone Replacement in Older Men and Atherosclerosis Progression,CONFLICT,1,-44.745750054575986,0.37536236019971625,0.32536236019971626
+1,V5_lambda_0.05,7,NCT00340665,Study of Infant Diets on Estrogen Activity and Development,CONFLICT,0,-44.28395965693999,0.3487496698150578,0.2987496698150578
+1,V5_lambda_0.05,8,NCT00223860,Provocative Testing Using LHRH and hCG of the Pituitary-Gonadal Axis in Persons With Spinal Cord Injury.,INSUFFICIENT_EVIDENCE,0,-43.324666617812674,0.2934662148771816,0.2934662148771816
+1,V5_lambda_0.05,9,NCT00351819,Effects of Testosterone Replacement on Pain Sensitivity and Pain Perception,NO_DETECTED_CONFLICT,1,-43.15017931312804,0.283410621171905,0.283410621171905
+1,V5_lambda_0.05,10,NCT00494208,TDSM- Testosterone Dose Response in Surgically Menopausal Women,CONFLICT,1,-43.576890255782274,0.3080017046130859,0.2580017046130859
+1,V5_lambda_0.10,1,NCT00064987,Follicle Stimulating Hormone (FSH) to Improve Testicular Development in Men With Hypogonadism,NO_DETECTED_CONFLICT,1,-55.58462654141425,1.0,1.0
+1,V5_lambda_0.10,2,NCT00493961,Studying the Effects of 7 Days of Gonadotropin Releasing Hormone (GnRH) Treatment in Men With Hypogonadism,NO_DETECTED_CONFLICT,2,-49.20886068896047,0.6325686210344764,0.6325686210344764
+1,V5_lambda_0.10,3,NCT00240981,TOM: Testosterone in Older Men With Sarcopenia,CONFLICT,1,-46.75177719728257,0.4909684436639134,0.39096844366391337
+1,V5_lambda_0.10,4,NCT00183040,HORMA: Hormonal Regulators of Muscle and Metabolism in Aging,CONFLICT,1,-45.90372226204131,0.4420955707408449,0.34209557074084485
+1,V5_lambda_0.10,5,NCT00392756,Examination of Idiopathic Hypogonadotropic Hypogonadism (IHH)and Kallmann Syndrome (KS),INSUFFICIENT_EVIDENCE,2,-43.90675106803848,0.3270113759088629,0.3270113759088629
+1,V5_lambda_0.10,6,NCT00223860,Provocative Testing Using LHRH and hCG of the Pituitary-Gonadal Axis in Persons With Spinal Cord Injury.,INSUFFICIENT_EVIDENCE,0,-43.324666617812674,0.2934662148771816,0.2934662148771816
+1,V5_lambda_0.10,7,NCT00351819,Effects of Testosterone Replacement on Pain Sensitivity and Pain Perception,NO_DETECTED_CONFLICT,1,-43.15017931312804,0.283410621171905,0.283410621171905
+1,V5_lambda_0.10,8,NCT00287586,Testosterone Replacement in Older Men and Atherosclerosis Progression,CONFLICT,1,-44.745750054575986,0.37536236019971625,0.27536236019971627
+1,V5_lambda_0.10,9,NCT00340665,Study of Infant Diets on Estrogen Activity and Development,CONFLICT,0,-44.28395965693999,0.3487496698150578,0.24874966981505778
+1,V5_lambda_0.10,10,NCT00494208,TDSM- Testosterone Dose Response in Surgically Menopausal Women,CONFLICT,1,-43.576890255782274,0.3080017046130859,0.2080017046130859
+1,V5_lambda_0.20,1,NCT00064987,Follicle Stimulating Hormone (FSH) to Improve Testicular Development in Men With Hypogonadism,NO_DETECTED_CONFLICT,1,-55.58462654141425,1.0,1.0
+1,V5_lambda_0.20,2,NCT00493961,Studying the Effects of 7 Days of Gonadotropin Releasing Hormone (GnRH) Treatment in Men With Hypogonadism,NO_DETECTED_CONFLICT,2,-49.20886068896047,0.6325686210344764,0.6325686210344764
+1,V5_lambda_0.20,3,NCT00392756,Examination of Idiopathic Hypogonadotropic Hypogonadism (IHH)and Kallmann Syndrome (KS),INSUFFICIENT_EVIDENCE,2,-43.90675106803848,0.3270113759088629,0.3270113759088629
+1,V5_lambda_0.20,4,NCT00223860,Provocative Testing Using LHRH and hCG of the Pituitary-Gonadal Axis in Persons With Spinal Cord Injury.,INSUFFICIENT_EVIDENCE,0,-43.324666617812674,0.2934662148771816,0.2934662148771816
+1,V5_lambda_0.20,5,NCT00240981,TOM: Testosterone in Older Men With Sarcopenia,CONFLICT,1,-46.75177719728257,0.4909684436639134,0.2909684436639134
+1,V5_lambda_0.20,6,NCT00351819,Effects of Testosterone Replacement on Pain Sensitivity and Pain Perception,NO_DETECTED_CONFLICT,1,-43.15017931312804,0.283410621171905,0.283410621171905
+1,V5_lambda_0.20,7,NCT00183040,HORMA: Hormonal Regulators of Muscle and Metabolism in Aging,CONFLICT,1,-45.90372226204131,0.4420955707408449,0.24209557074084487
+1,V5_lambda_0.20,8,NCT00287586,Testosterone Replacement in Older Men and Atherosclerosis Progression,CONFLICT,1,-44.745750054575986,0.37536236019971625,0.17536236019971624
+1,V5_lambda_0.20,9,NCT00421460,The Therapy of Nebido as Mono or in Combination With PDE-5 Inhibitors in Hypogonadal Patients With Erectile Dysfunction,INSUFFICIENT_EVIDENCE,2,-40.99946147349844,0.15946610378083378,0.15946610378083378
+1,V5_lambda_0.20,10,NCT00729859,CEP-1 Hormonal Regulation of Circulating Endothelial Progenitor Cells and HDL-C in Men,INSUFFICIENT_EVIDENCE,0,-40.94630513887557,0.15640273762479515,0.15640273762479515
+1,V5_lambda_0.30,1,NCT00064987,Follicle Stimulating Hormone (FSH) to Improve Testicular Development in Men With Hypogonadism,NO_DETECTED_CONFLICT,1,-55.58462654141425,1.0,1.0
+1,V5_lambda_0.30,2,NCT00493961,Studying the Effects of 7 Days of Gonadotropin Releasing Hormone (GnRH) Treatment in Men With Hypogonadism,NO_DETECTED_CONFLICT,2,-49.20886068896047,0.6325686210344764,0.6325686210344764
+1,V5_lambda_0.30,3,NCT00392756,Examination of Idiopathic Hypogonadotropic Hypogonadism (IHH)and Kallmann Syndrome (KS),INSUFFICIENT_EVIDENCE,2,-43.90675106803848,0.3270113759088629,0.3270113759088629
+1,V5_lambda_0.30,4,NCT00223860,Provocative Testing Using LHRH and hCG of the Pituitary-Gonadal Axis in Persons With Spinal Cord Injury.,INSUFFICIENT_EVIDENCE,0,-43.324666617812674,0.2934662148771816,0.2934662148771816
+1,V5_lambda_0.30,5,NCT00351819,Effects of Testosterone Replacement on Pain Sensitivity and Pain Perception,NO_DETECTED_CONFLICT,1,-43.15017931312804,0.283410621171905,0.283410621171905
+1,V5_lambda_0.30,6,NCT00240981,TOM: Testosterone in Older Men With Sarcopenia,CONFLICT,1,-46.75177719728257,0.4909684436639134,0.1909684436639134
+1,V5_lambda_0.30,7,NCT00421460,The Therapy of Nebido as Mono or in Combination With PDE-5 Inhibitors in Hypogonadal Patients With Erectile Dysfunction,INSUFFICIENT_EVIDENCE,2,-40.99946147349844,0.15946610378083378,0.15946610378083378
+1,V5_lambda_0.30,8,NCT00729859,CEP-1 Hormonal Regulation of Circulating Endothelial Progenitor Cells and HDL-C in Men,INSUFFICIENT_EVIDENCE,0,-40.94630513887557,0.15640273762479515,0.15640273762479515
+1,V5_lambda_0.30,9,NCT00183040,HORMA: Hormonal Regulators of Muscle and Metabolism in Aging,CONFLICT,1,-45.90372226204131,0.4420955707408449,0.1420955707408449
+1,V5_lambda_0.30,10,NCT00839319,HOP-3 Manipulation of the Intratesticular Hormonal Milieu With Exogenous Testosterone,INSUFFICIENT_EVIDENCE,0,-40.12779589672374,0.1092325644252683,0.1092325644252683
+1,V5_lambda_0.50,1,NCT00064987,Follicle Stimulating Hormone (FSH) to Improve Testicular Development in Men With Hypogonadism,NO_DETECTED_CONFLICT,1,-55.58462654141425,1.0,1.0
+1,V5_lambda_0.50,2,NCT00493961,Studying the Effects of 7 Days of Gonadotropin Releasing Hormone (GnRH) Treatment in Men With Hypogonadism,NO_DETECTED_CONFLICT,2,-49.20886068896047,0.6325686210344764,0.6325686210344764
+1,V5_lambda_0.50,3,NCT00392756,Examination of Idiopathic Hypogonadotropic Hypogonadism (IHH)and Kallmann Syndrome (KS),INSUFFICIENT_EVIDENCE,2,-43.90675106803848,0.3270113759088629,0.3270113759088629
+1,V5_lambda_0.50,4,NCT00223860,Provocative Testing Using LHRH and hCG of the Pituitary-Gonadal Axis in Persons With Spinal Cord Injury.,INSUFFICIENT_EVIDENCE,0,-43.324666617812674,0.2934662148771816,0.2934662148771816
+1,V5_lambda_0.50,5,NCT00351819,Effects of Testosterone Replacement on Pain Sensitivity and Pain Perception,NO_DETECTED_CONFLICT,1,-43.15017931312804,0.283410621171905,0.283410621171905
+1,V5_lambda_0.50,6,NCT00421460,The Therapy of Nebido as Mono or in Combination With PDE-5 Inhibitors in Hypogonadal Patients With Erectile Dysfunction,INSUFFICIENT_EVIDENCE,2,-40.99946147349844,0.15946610378083378,0.15946610378083378
+1,V5_lambda_0.50,7,NCT00729859,CEP-1 Hormonal Regulation of Circulating Endothelial Progenitor Cells and HDL-C in Men,INSUFFICIENT_EVIDENCE,0,-40.94630513887557,0.15640273762479515,0.15640273762479515
+1,V5_lambda_0.50,8,NCT00839319,HOP-3 Manipulation of the Intratesticular Hormonal Milieu With Exogenous Testosterone,INSUFFICIENT_EVIDENCE,0,-40.12779589672374,0.1092325644252683,0.1092325644252683
+1,V5_lambda_0.50,9,NCT00975650,Efficacy and Tolerability of an Intra-Nasal Testosterone Product,INSUFFICIENT_EVIDENCE,1,-39.64225909315669,0.08125138359120515,0.08125138359120515
+1,V5_lambda_0.50,10,NCT00378690,A Phase IIIb Study of Intermittent Versus Continuous Hormone Deprivation Treatment With ELIGARD,INSUFFICIENT_EVIDENCE,0,-39.224003837843576,0.057147596097169615,0.057147596097169615
+1,V5_lambda_1.00,1,NCT00064987,Follicle Stimulating Hormone (FSH) to Improve Testicular Development in Men With Hypogonadism,NO_DETECTED_CONFLICT,1,-55.58462654141425,1.0,1.0
+1,V5_lambda_1.00,2,NCT00493961,Studying the Effects of 7 Days of Gonadotropin Releasing Hormone (GnRH) Treatment in Men With Hypogonadism,NO_DETECTED_CONFLICT,2,-49.20886068896047,0.6325686210344764,0.6325686210344764
+1,V5_lambda_1.00,3,NCT00392756,Examination of Idiopathic Hypogonadotropic Hypogonadism (IHH)and Kallmann Syndrome (KS),INSUFFICIENT_EVIDENCE,2,-43.90675106803848,0.3270113759088629,0.3270113759088629
+1,V5_lambda_1.00,4,NCT00223860,Provocative Testing Using LHRH and hCG of the Pituitary-Gonadal Axis in Persons With Spinal Cord Injury.,INSUFFICIENT_EVIDENCE,0,-43.324666617812674,0.2934662148771816,0.2934662148771816
+1,V5_lambda_1.00,5,NCT00351819,Effects of Testosterone Replacement on Pain Sensitivity and Pain Perception,NO_DETECTED_CONFLICT,1,-43.15017931312804,0.283410621171905,0.283410621171905
+1,V5_lambda_1.00,6,NCT00421460,The Therapy of Nebido as Mono or in Combination With PDE-5 Inhibitors in Hypogonadal Patients With Erectile Dysfunction,INSUFFICIENT_EVIDENCE,2,-40.99946147349844,0.15946610378083378,0.15946610378083378
+1,V5_lambda_1.00,7,NCT00729859,CEP-1 Hormonal Regulation of Circulating Endothelial Progenitor Cells and HDL-C in Men,INSUFFICIENT_EVIDENCE,0,-40.94630513887557,0.15640273762479515,0.15640273762479515
+1,V5_lambda_1.00,8,NCT00839319,HOP-3 Manipulation of the Intratesticular Hormonal Milieu With Exogenous Testosterone,INSUFFICIENT_EVIDENCE,0,-40.12779589672374,0.1092325644252683,0.1092325644252683
+1,V5_lambda_1.00,9,NCT00975650,Efficacy and Tolerability of an Intra-Nasal Testosterone Product,INSUFFICIENT_EVIDENCE,1,-39.64225909315669,0.08125138359120515,0.08125138359120515
+1,V5_lambda_1.00,10,NCT00378690,A Phase IIIb Study of Intermittent Versus Continuous Hormone Deprivation Treatment With ELIGARD,INSUFFICIENT_EVIDENCE,0,-39.224003837843576,0.057147596097169615,0.057147596097169615
+22,V1,1,NCT00220584,An Open-Label Trial of Donepezil in Fragile X Syndrome,INSUFFICIENT_EVIDENCE,2,-79.56273068876602,,
+22,V1,2,NCT00013559,Natural History Study of Smith-Magenis Syndrome,INSUFFICIENT_EVIDENCE,0,-59.38896232722502,,
+22,V1,3,NCT00879502,Examining Physiology and Brain Function in People With the Fragile X Premutation,CONFLICT,1,-56.70459101603825,,
+22,V1,4,NCT00858689,Add-on Pilot Trial of Minocycline to Treat Fragile X Syndrome,INSUFFICIENT_EVIDENCE,2,-54.33611476584988,,
+22,V1,5,NCT00338611,Convergence Insufficiency Treatment Trial (CITT),INSUFFICIENT_EVIDENCE,UNJUDGED,-51.587319973992955,,
+22,V1,6,NCT00713635,Prenatal Effects of Congenital Heart Disease (CHD) on Neurodevelopmental Outcome,INSUFFICIENT_EVIDENCE,0,-50.06124476527142,,
+22,V1,7,NCT00718341,"Efficacy, Safety and Tolerability of AFQ056 in Fragile X Patients",CONFLICT,2,-49.04651452299482,,
+22,V1,8,NCT00691223,Study of Selected X-linked Disorders: Goltz Syndrome,INSUFFICIENT_EVIDENCE,0,-47.698189463604066,,
+22,V1,9,NCT00061412,Comprehensive Program to Improve Reading and Writing Skills in At-Risk and Dyslexic Children,INSUFFICIENT_EVIDENCE,UNJUDGED,-47.49580449082437,,
+22,V1,10,NCT00005357,Pulmonary Hypertension--Mechanisms and Family Registry,INSUFFICIENT_EVIDENCE,0,-46.48001492820249,,
+22,V4,1,NCT00220584,An Open-Label Trial of Donepezil in Fragile X Syndrome,INSUFFICIENT_EVIDENCE,2,-79.56273068876602,,
+22,V4,2,NCT00013559,Natural History Study of Smith-Magenis Syndrome,INSUFFICIENT_EVIDENCE,0,-59.38896232722502,,
+22,V4,3,NCT00858689,Add-on Pilot Trial of Minocycline to Treat Fragile X Syndrome,INSUFFICIENT_EVIDENCE,2,-54.33611476584988,,
+22,V4,4,NCT00338611,Convergence Insufficiency Treatment Trial (CITT),INSUFFICIENT_EVIDENCE,UNJUDGED,-51.587319973992955,,
+22,V4,5,NCT00713635,Prenatal Effects of Congenital Heart Disease (CHD) on Neurodevelopmental Outcome,INSUFFICIENT_EVIDENCE,0,-50.06124476527142,,
+22,V4,6,NCT00691223,Study of Selected X-linked Disorders: Goltz Syndrome,INSUFFICIENT_EVIDENCE,0,-47.698189463604066,,
+22,V4,7,NCT00061412,Comprehensive Program to Improve Reading and Writing Skills in At-Risk and Dyslexic Children,INSUFFICIENT_EVIDENCE,UNJUDGED,-47.49580449082437,,
+22,V4,8,NCT00005357,Pulmonary Hypertension--Mechanisms and Family Registry,INSUFFICIENT_EVIDENCE,0,-46.48001492820249,,
+22,V4,9,NCT00078091,Genetics and Clinical Characteristics of Bardet-Biedl Syndrome,INSUFFICIENT_EVIDENCE,UNJUDGED,-46.29752833413266,,
+22,V4,10,NCT00246792,Enhancing Self-Understanding and Social Integration of Middle School Students With Learning Disabilities,INSUFFICIENT_EVIDENCE,UNJUDGED,-45.61465584791386,,
+22,V5_lambda_0.00,1,NCT00220584,An Open-Label Trial of Donepezil in Fragile X Syndrome,INSUFFICIENT_EVIDENCE,2,-79.56273068876602,1.0,1.0
+22,V5_lambda_0.00,2,NCT00013559,Natural History Study of Smith-Magenis Syndrome,INSUFFICIENT_EVIDENCE,0,-59.38896232722502,0.5023493450252848,0.5023493450252848
+22,V5_lambda_0.00,3,NCT00879502,Examining Physiology and Brain Function in People With the Fragile X Premutation,CONFLICT,1,-56.70459101603825,0.4361307230372316,0.4361307230372316
+22,V5_lambda_0.00,4,NCT00858689,Add-on Pilot Trial of Minocycline to Treat Fragile X Syndrome,INSUFFICIENT_EVIDENCE,2,-54.33611476584988,0.37770466519444856,0.37770466519444856
+22,V5_lambda_0.00,5,NCT00338611,Convergence Insufficiency Treatment Trial (CITT),INSUFFICIENT_EVIDENCE,UNJUDGED,-51.587319973992955,0.3098968315739087,0.3098968315739087
+22,V5_lambda_0.00,6,NCT00713635,Prenatal Effects of Congenital Heart Disease (CHD) on Neurodevelopmental Outcome,INSUFFICIENT_EVIDENCE,0,-50.06124476527142,0.27225129537310855,0.27225129537310855
+22,V5_lambda_0.00,7,NCT00718341,"Efficacy, Safety and Tolerability of AFQ056 in Fragile X Patients",CONFLICT,2,-49.04651452299482,0.24721972166602219,0.24721972166602219
+22,V5_lambda_0.00,8,NCT00691223,Study of Selected X-linked Disorders: Goltz Syndrome,INSUFFICIENT_EVIDENCE,0,-47.698189463604066,0.21395896260011532,0.21395896260011532
+22,V5_lambda_0.00,9,NCT00061412,Comprehensive Program to Improve Reading and Writing Skills in At-Risk and Dyslexic Children,INSUFFICIENT_EVIDENCE,UNJUDGED,-47.49580449082437,0.208966488588524,0.208966488588524
+22,V5_lambda_0.00,10,NCT00005357,Pulmonary Hypertension--Mechanisms and Family Registry,INSUFFICIENT_EVIDENCE,0,-46.48001492820249,0.18390878334992566,0.18390878334992566
+22,V5_lambda_0.05,1,NCT00220584,An Open-Label Trial of Donepezil in Fragile X Syndrome,INSUFFICIENT_EVIDENCE,2,-79.56273068876602,1.0,1.0
+22,V5_lambda_0.05,2,NCT00013559,Natural History Study of Smith-Magenis Syndrome,INSUFFICIENT_EVIDENCE,0,-59.38896232722502,0.5023493450252848,0.5023493450252848
+22,V5_lambda_0.05,3,NCT00879502,Examining Physiology and Brain Function in People With the Fragile X Premutation,CONFLICT,1,-56.70459101603825,0.4361307230372316,0.3861307230372316
+22,V5_lambda_0.05,4,NCT00858689,Add-on Pilot Trial of Minocycline to Treat Fragile X Syndrome,INSUFFICIENT_EVIDENCE,2,-54.33611476584988,0.37770466519444856,0.37770466519444856
+22,V5_lambda_0.05,5,NCT00338611,Convergence Insufficiency Treatment Trial (CITT),INSUFFICIENT_EVIDENCE,UNJUDGED,-51.587319973992955,0.3098968315739087,0.3098968315739087
+22,V5_lambda_0.05,6,NCT00713635,Prenatal Effects of Congenital Heart Disease (CHD) on Neurodevelopmental Outcome,INSUFFICIENT_EVIDENCE,0,-50.06124476527142,0.27225129537310855,0.27225129537310855
+22,V5_lambda_0.05,7,NCT00691223,Study of Selected X-linked Disorders: Goltz Syndrome,INSUFFICIENT_EVIDENCE,0,-47.698189463604066,0.21395896260011532,0.21395896260011532
+22,V5_lambda_0.05,8,NCT00061412,Comprehensive Program to Improve Reading and Writing Skills in At-Risk and Dyslexic Children,INSUFFICIENT_EVIDENCE,UNJUDGED,-47.49580449082437,0.208966488588524,0.208966488588524
+22,V5_lambda_0.05,9,NCT00718341,"Efficacy, Safety and Tolerability of AFQ056 in Fragile X Patients",CONFLICT,2,-49.04651452299482,0.24721972166602219,0.1972197216660222
+22,V5_lambda_0.05,10,NCT00005357,Pulmonary Hypertension--Mechanisms and Family Registry,INSUFFICIENT_EVIDENCE,0,-46.48001492820249,0.18390878334992566,0.18390878334992566
+22,V5_lambda_0.10,1,NCT00220584,An Open-Label Trial of Donepezil in Fragile X Syndrome,INSUFFICIENT_EVIDENCE,2,-79.56273068876602,1.0,1.0
+22,V5_lambda_0.10,2,NCT00013559,Natural History Study of Smith-Magenis Syndrome,INSUFFICIENT_EVIDENCE,0,-59.38896232722502,0.5023493450252848,0.5023493450252848
+22,V5_lambda_0.10,3,NCT00858689,Add-on Pilot Trial of Minocycline to Treat Fragile X Syndrome,INSUFFICIENT_EVIDENCE,2,-54.33611476584988,0.37770466519444856,0.37770466519444856
+22,V5_lambda_0.10,4,NCT00879502,Examining Physiology and Brain Function in People With the Fragile X Premutation,CONFLICT,1,-56.70459101603825,0.4361307230372316,0.33613072303723157
+22,V5_lambda_0.10,5,NCT00338611,Convergence Insufficiency Treatment Trial (CITT),INSUFFICIENT_EVIDENCE,UNJUDGED,-51.587319973992955,0.3098968315739087,0.3098968315739087
+22,V5_lambda_0.10,6,NCT00713635,Prenatal Effects of Congenital Heart Disease (CHD) on Neurodevelopmental Outcome,INSUFFICIENT_EVIDENCE,0,-50.06124476527142,0.27225129537310855,0.27225129537310855
+22,V5_lambda_0.10,7,NCT00691223,Study of Selected X-linked Disorders: Goltz Syndrome,INSUFFICIENT_EVIDENCE,0,-47.698189463604066,0.21395896260011532,0.21395896260011532
+22,V5_lambda_0.10,8,NCT00061412,Comprehensive Program to Improve Reading and Writing Skills in At-Risk and Dyslexic Children,INSUFFICIENT_EVIDENCE,UNJUDGED,-47.49580449082437,0.208966488588524,0.208966488588524
+22,V5_lambda_0.10,9,NCT00005357,Pulmonary Hypertension--Mechanisms and Family Registry,INSUFFICIENT_EVIDENCE,0,-46.48001492820249,0.18390878334992566,0.18390878334992566
+22,V5_lambda_0.10,10,NCT00078091,Genetics and Clinical Characteristics of Bardet-Biedl Syndrome,INSUFFICIENT_EVIDENCE,UNJUDGED,-46.29752833413266,0.1794071666249073,0.1794071666249073
+22,V5_lambda_0.20,1,NCT00220584,An Open-Label Trial of Donepezil in Fragile X Syndrome,INSUFFICIENT_EVIDENCE,2,-79.56273068876602,1.0,1.0
+22,V5_lambda_0.20,2,NCT00013559,Natural History Study of Smith-Magenis Syndrome,INSUFFICIENT_EVIDENCE,0,-59.38896232722502,0.5023493450252848,0.5023493450252848
+22,V5_lambda_0.20,3,NCT00858689,Add-on Pilot Trial of Minocycline to Treat Fragile X Syndrome,INSUFFICIENT_EVIDENCE,2,-54.33611476584988,0.37770466519444856,0.37770466519444856
+22,V5_lambda_0.20,4,NCT00338611,Convergence Insufficiency Treatment Trial (CITT),INSUFFICIENT_EVIDENCE,UNJUDGED,-51.587319973992955,0.3098968315739087,0.3098968315739087
+22,V5_lambda_0.20,5,NCT00713635,Prenatal Effects of Congenital Heart Disease (CHD) on Neurodevelopmental Outcome,INSUFFICIENT_EVIDENCE,0,-50.06124476527142,0.27225129537310855,0.27225129537310855
+22,V5_lambda_0.20,6,NCT00879502,Examining Physiology and Brain Function in People With the Fragile X Premutation,CONFLICT,1,-56.70459101603825,0.4361307230372316,0.2361307230372316
+22,V5_lambda_0.20,7,NCT00691223,Study of Selected X-linked Disorders: Goltz Syndrome,INSUFFICIENT_EVIDENCE,0,-47.698189463604066,0.21395896260011532,0.21395896260011532
+22,V5_lambda_0.20,8,NCT00061412,Comprehensive Program to Improve Reading and Writing Skills in At-Risk and Dyslexic Children,INSUFFICIENT_EVIDENCE,UNJUDGED,-47.49580449082437,0.208966488588524,0.208966488588524
+22,V5_lambda_0.20,9,NCT00005357,Pulmonary Hypertension--Mechanisms and Family Registry,INSUFFICIENT_EVIDENCE,0,-46.48001492820249,0.18390878334992566,0.18390878334992566
+22,V5_lambda_0.20,10,NCT00078091,Genetics and Clinical Characteristics of Bardet-Biedl Syndrome,INSUFFICIENT_EVIDENCE,UNJUDGED,-46.29752833413266,0.1794071666249073,0.1794071666249073
+22,V5_lambda_0.30,1,NCT00220584,An Open-Label Trial of Donepezil in Fragile X Syndrome,INSUFFICIENT_EVIDENCE,2,-79.56273068876602,1.0,1.0
+22,V5_lambda_0.30,2,NCT00013559,Natural History Study of Smith-Magenis Syndrome,INSUFFICIENT_EVIDENCE,0,-59.38896232722502,0.5023493450252848,0.5023493450252848
+22,V5_lambda_0.30,3,NCT00858689,Add-on Pilot Trial of Minocycline to Treat Fragile X Syndrome,INSUFFICIENT_EVIDENCE,2,-54.33611476584988,0.37770466519444856,0.37770466519444856
+22,V5_lambda_0.30,4,NCT00338611,Convergence Insufficiency Treatment Trial (CITT),INSUFFICIENT_EVIDENCE,UNJUDGED,-51.587319973992955,0.3098968315739087,0.3098968315739087
+22,V5_lambda_0.30,5,NCT00713635,Prenatal Effects of Congenital Heart Disease (CHD) on Neurodevelopmental Outcome,INSUFFICIENT_EVIDENCE,0,-50.06124476527142,0.27225129537310855,0.27225129537310855
+22,V5_lambda_0.30,6,NCT00691223,Study of Selected X-linked Disorders: Goltz Syndrome,INSUFFICIENT_EVIDENCE,0,-47.698189463604066,0.21395896260011532,0.21395896260011532
+22,V5_lambda_0.30,7,NCT00061412,Comprehensive Program to Improve Reading and Writing Skills in At-Risk and Dyslexic Children,INSUFFICIENT_EVIDENCE,UNJUDGED,-47.49580449082437,0.208966488588524,0.208966488588524
+22,V5_lambda_0.30,8,NCT00005357,Pulmonary Hypertension--Mechanisms and Family Registry,INSUFFICIENT_EVIDENCE,0,-46.48001492820249,0.18390878334992566,0.18390878334992566
+22,V5_lambda_0.30,9,NCT00078091,Genetics and Clinical Characteristics of Bardet-Biedl Syndrome,INSUFFICIENT_EVIDENCE,UNJUDGED,-46.29752833413266,0.1794071666249073,0.1794071666249073
+22,V5_lambda_0.30,10,NCT00246792,Enhancing Self-Understanding and Social Integration of Middle School Students With Learning Disabilities,INSUFFICIENT_EVIDENCE,UNJUDGED,-45.61465584791386,0.16256192809828438,0.16256192809828438
+22,V5_lambda_0.50,1,NCT00220584,An Open-Label Trial of Donepezil in Fragile X Syndrome,INSUFFICIENT_EVIDENCE,2,-79.56273068876602,1.0,1.0
+22,V5_lambda_0.50,2,NCT00013559,Natural History Study of Smith-Magenis Syndrome,INSUFFICIENT_EVIDENCE,0,-59.38896232722502,0.5023493450252848,0.5023493450252848
+22,V5_lambda_0.50,3,NCT00858689,Add-on Pilot Trial of Minocycline to Treat Fragile X Syndrome,INSUFFICIENT_EVIDENCE,2,-54.33611476584988,0.37770466519444856,0.37770466519444856
+22,V5_lambda_0.50,4,NCT00338611,Convergence Insufficiency Treatment Trial (CITT),INSUFFICIENT_EVIDENCE,UNJUDGED,-51.587319973992955,0.3098968315739087,0.3098968315739087
+22,V5_lambda_0.50,5,NCT00713635,Prenatal Effects of Congenital Heart Disease (CHD) on Neurodevelopmental Outcome,INSUFFICIENT_EVIDENCE,0,-50.06124476527142,0.27225129537310855,0.27225129537310855
+22,V5_lambda_0.50,6,NCT00691223,Study of Selected X-linked Disorders: Goltz Syndrome,INSUFFICIENT_EVIDENCE,0,-47.698189463604066,0.21395896260011532,0.21395896260011532
+22,V5_lambda_0.50,7,NCT00061412,Comprehensive Program to Improve Reading and Writing Skills in At-Risk and Dyslexic Children,INSUFFICIENT_EVIDENCE,UNJUDGED,-47.49580449082437,0.208966488588524,0.208966488588524
+22,V5_lambda_0.50,8,NCT00005357,Pulmonary Hypertension--Mechanisms and Family Registry,INSUFFICIENT_EVIDENCE,0,-46.48001492820249,0.18390878334992566,0.18390878334992566
+22,V5_lambda_0.50,9,NCT00078091,Genetics and Clinical Characteristics of Bardet-Biedl Syndrome,INSUFFICIENT_EVIDENCE,UNJUDGED,-46.29752833413266,0.1794071666249073,0.1794071666249073
+22,V5_lambda_0.50,10,NCT00246792,Enhancing Self-Understanding and Social Integration of Middle School Students With Learning Disabilities,INSUFFICIENT_EVIDENCE,UNJUDGED,-45.61465584791386,0.16256192809828438,0.16256192809828438
+22,V5_lambda_1.00,1,NCT00220584,An Open-Label Trial of Donepezil in Fragile X Syndrome,INSUFFICIENT_EVIDENCE,2,-79.56273068876602,1.0,1.0
+22,V5_lambda_1.00,2,NCT00013559,Natural History Study of Smith-Magenis Syndrome,INSUFFICIENT_EVIDENCE,0,-59.38896232722502,0.5023493450252848,0.5023493450252848
+22,V5_lambda_1.00,3,NCT00858689,Add-on Pilot Trial of Minocycline to Treat Fragile X Syndrome,INSUFFICIENT_EVIDENCE,2,-54.33611476584988,0.37770466519444856,0.37770466519444856
+22,V5_lambda_1.00,4,NCT00338611,Convergence Insufficiency Treatment Trial (CITT),INSUFFICIENT_EVIDENCE,UNJUDGED,-51.587319973992955,0.3098968315739087,0.3098968315739087
+22,V5_lambda_1.00,5,NCT00713635,Prenatal Effects of Congenital Heart Disease (CHD) on Neurodevelopmental Outcome,INSUFFICIENT_EVIDENCE,0,-50.06124476527142,0.27225129537310855,0.27225129537310855
+22,V5_lambda_1.00,6,NCT00691223,Study of Selected X-linked Disorders: Goltz Syndrome,INSUFFICIENT_EVIDENCE,0,-47.698189463604066,0.21395896260011532,0.21395896260011532
+22,V5_lambda_1.00,7,NCT00061412,Comprehensive Program to Improve Reading and Writing Skills in At-Risk and Dyslexic Children,INSUFFICIENT_EVIDENCE,UNJUDGED,-47.49580449082437,0.208966488588524,0.208966488588524
+22,V5_lambda_1.00,8,NCT00005357,Pulmonary Hypertension--Mechanisms and Family Registry,INSUFFICIENT_EVIDENCE,0,-46.48001492820249,0.18390878334992566,0.18390878334992566
+22,V5_lambda_1.00,9,NCT00078091,Genetics and Clinical Characteristics of Bardet-Biedl Syndrome,INSUFFICIENT_EVIDENCE,UNJUDGED,-46.29752833413266,0.1794071666249073,0.1794071666249073
+22,V5_lambda_1.00,10,NCT00246792,Enhancing Self-Understanding and Social Integration of Middle School Students With Learning Disabilities,INSUFFICIENT_EVIDENCE,UNJUDGED,-45.61465584791386,0.16256192809828438,0.16256192809828438
+34,V1,1,NCT00130949,ALGRX 4975 in the Treatment of Tennis Elbow,CONFLICT,1,-69.05262609555035,,
+34,V1,2,NCT00119704,Treatment of Tennis Elbow With Botulinum Toxin,CONFLICT,1,-65.53252374831075,,
+34,V1,3,NCT00975442,Effects of Eccentric Training for Patients With Lateral Epicondylalgia,CONFLICT,0,-61.929095421000405,,
+34,V1,4,NCT00110318,Trial of Physiotherapy and Corticosteroid Injections in Lateral Epicondylalgia,CONFLICT,2,-59.652849933555856,,
+34,V1,5,NCT00438672,Corticosteroid Injection for Common Upper Extremity Problems,CONFLICT,1,-58.31613917377285,,
+34,V1,6,NCT00160303,Efficacy Study of Prolotherapy vs Corticosteroid for Tennis Elbow,CONFLICT,0,-57.52469189848735,,
+34,V1,7,NCT00930709,Botulinum Toxin Versus Active Strength Training in the Treatment of Lateral Epicondylitis,CONFLICT,1,-55.40139306470387,,
+34,V1,8,NCT00631501,Doxycycline for Lateral Epicondylalgia - RCT,CONFLICT,1,-53.839692606622734,,
+34,V1,9,NCT00395616,Comparison Between Type A Botulinum Toxin Injection and Corticosteroid Injection in the Treatment of Tennis Elbow,CONFLICT,0,-53.745467906845356,,
+34,V1,10,NCT00888225,Tennis Elbow Trial,CONFLICT,0,-51.465750024125704,,
+34,V4,1,NCT00871208,Trial of Treatment of Atopic Dermatitis With Concurrent Altabax® and Topical Low-Potency Corticosteroids Versus Low-Potency Corticosteroid Mono-therapy,INSUFFICIENT_EVIDENCE,UNJUDGED,-41.407182076074804,,
+34,V4,2,NCT00631020,"Youth Smoking Cessation: Therapy +/- ""The Patch""",INSUFFICIENT_EVIDENCE,UNJUDGED,-38.43095203749875,,
+34,V4,3,NCT00130949,ALGRX 4975 in the Treatment of Tennis Elbow,CONFLICT,1,-69.05262609555035,,
+34,V4,4,NCT00119704,Treatment of Tennis Elbow With Botulinum Toxin,CONFLICT,1,-65.53252374831075,,
+34,V4,5,NCT00975442,Effects of Eccentric Training for Patients With Lateral Epicondylalgia,CONFLICT,0,-61.929095421000405,,
+34,V4,6,NCT00110318,Trial of Physiotherapy and Corticosteroid Injections in Lateral Epicondylalgia,CONFLICT,2,-59.652849933555856,,
+34,V4,7,NCT00438672,Corticosteroid Injection for Common Upper Extremity Problems,CONFLICT,1,-58.31613917377285,,
+34,V4,8,NCT00160303,Efficacy Study of Prolotherapy vs Corticosteroid for Tennis Elbow,CONFLICT,0,-57.52469189848735,,
+34,V4,9,NCT00930709,Botulinum Toxin Versus Active Strength Training in the Treatment of Lateral Epicondylitis,CONFLICT,1,-55.40139306470387,,
+34,V4,10,NCT00631501,Doxycycline for Lateral Epicondylalgia - RCT,CONFLICT,1,-53.839692606622734,,
+34,V5_lambda_0.00,1,NCT00130949,ALGRX 4975 in the Treatment of Tennis Elbow,CONFLICT,1,-69.05262609555035,1.0,1.0
+34,V5_lambda_0.00,2,NCT00119704,Treatment of Tennis Elbow With Botulinum Toxin,CONFLICT,1,-65.53252374831075,0.8850453982180627,0.8850453982180627
+34,V5_lambda_0.00,3,NCT00975442,Effects of Eccentric Training for Patients With Lateral Epicondylalgia,CONFLICT,0,-61.929095421000405,0.767369652585114,0.767369652585114
+34,V5_lambda_0.00,4,NCT00110318,Trial of Physiotherapy and Corticosteroid Injections in Lateral Epicondylalgia,CONFLICT,2,-59.652849933555856,0.6930351964371805,0.6930351964371805
+34,V5_lambda_0.00,5,NCT00438672,Corticosteroid Injection for Common Upper Extremity Problems,CONFLICT,1,-58.31613917377285,0.6493827574082458,0.6493827574082458
+34,V5_lambda_0.00,6,NCT00160303,Efficacy Study of Prolotherapy vs Corticosteroid for Tennis Elbow,CONFLICT,0,-57.52469189848735,0.623536774142109,0.623536774142109
+34,V5_lambda_0.00,7,NCT00930709,Botulinum Toxin Versus Active Strength Training in the Treatment of Lateral Epicondylitis,CONFLICT,1,-55.40139306470387,0.5541970368776408,0.5541970368776408
+34,V5_lambda_0.00,8,NCT00631501,Doxycycline for Lateral Epicondylalgia - RCT,CONFLICT,1,-53.839692606622734,0.5031971975115593,0.5031971975115593
+34,V5_lambda_0.00,9,NCT00395616,Comparison Between Type A Botulinum Toxin Injection and Corticosteroid Injection in the Treatment of Tennis Elbow,CONFLICT,0,-53.745467906845356,0.5001201384455282,0.5001201384455282
+34,V5_lambda_0.00,10,NCT00888225,Tennis Elbow Trial,CONFLICT,0,-51.465750024125704,0.425672285646957,0.425672285646957
+34,V5_lambda_0.05,1,NCT00130949,ALGRX 4975 in the Treatment of Tennis Elbow,CONFLICT,1,-69.05262609555035,1.0,0.95
+34,V5_lambda_0.05,2,NCT00119704,Treatment of Tennis Elbow With Botulinum Toxin,CONFLICT,1,-65.53252374831075,0.8850453982180627,0.8350453982180627
+34,V5_lambda_0.05,3,NCT00975442,Effects of Eccentric Training for Patients With Lateral Epicondylalgia,CONFLICT,0,-61.929095421000405,0.767369652585114,0.717369652585114
+34,V5_lambda_0.05,4,NCT00110318,Trial of Physiotherapy and Corticosteroid Injections in Lateral Epicondylalgia,CONFLICT,2,-59.652849933555856,0.6930351964371805,0.6430351964371804
+34,V5_lambda_0.05,5,NCT00438672,Corticosteroid Injection for Common Upper Extremity Problems,CONFLICT,1,-58.31613917377285,0.6493827574082458,0.5993827574082458
+34,V5_lambda_0.05,6,NCT00160303,Efficacy Study of Prolotherapy vs Corticosteroid for Tennis Elbow,CONFLICT,0,-57.52469189848735,0.623536774142109,0.5735367741421089
+34,V5_lambda_0.05,7,NCT00930709,Botulinum Toxin Versus Active Strength Training in the Treatment of Lateral Epicondylitis,CONFLICT,1,-55.40139306470387,0.5541970368776408,0.5041970368776407
+34,V5_lambda_0.05,8,NCT00631501,Doxycycline for Lateral Epicondylalgia - RCT,CONFLICT,1,-53.839692606622734,0.5031971975115593,0.45319719751155935
+34,V5_lambda_0.05,9,NCT00395616,Comparison Between Type A Botulinum Toxin Injection and Corticosteroid Injection in the Treatment of Tennis Elbow,CONFLICT,0,-53.745467906845356,0.5001201384455282,0.4501201384455282
+34,V5_lambda_0.05,10,NCT00888225,Tennis Elbow Trial,CONFLICT,0,-51.465750024125704,0.425672285646957,0.37567228564695704
+34,V5_lambda_0.10,1,NCT00130949,ALGRX 4975 in the Treatment of Tennis Elbow,CONFLICT,1,-69.05262609555035,1.0,0.9
+34,V5_lambda_0.10,2,NCT00119704,Treatment of Tennis Elbow With Botulinum Toxin,CONFLICT,1,-65.53252374831075,0.8850453982180627,0.7850453982180627
+34,V5_lambda_0.10,3,NCT00975442,Effects of Eccentric Training for Patients With Lateral Epicondylalgia,CONFLICT,0,-61.929095421000405,0.767369652585114,0.667369652585114
+34,V5_lambda_0.10,4,NCT00110318,Trial of Physiotherapy and Corticosteroid Injections in Lateral Epicondylalgia,CONFLICT,2,-59.652849933555856,0.6930351964371805,0.5930351964371805
+34,V5_lambda_0.10,5,NCT00438672,Corticosteroid Injection for Common Upper Extremity Problems,CONFLICT,1,-58.31613917377285,0.6493827574082458,0.5493827574082458
+34,V5_lambda_0.10,6,NCT00160303,Efficacy Study of Prolotherapy vs Corticosteroid for Tennis Elbow,CONFLICT,0,-57.52469189848735,0.623536774142109,0.523536774142109
+34,V5_lambda_0.10,7,NCT00930709,Botulinum Toxin Versus Active Strength Training in the Treatment of Lateral Epicondylitis,CONFLICT,1,-55.40139306470387,0.5541970368776408,0.4541970368776408
+34,V5_lambda_0.10,8,NCT00631501,Doxycycline for Lateral Epicondylalgia - RCT,CONFLICT,1,-53.839692606622734,0.5031971975115593,0.40319719751155936
+34,V5_lambda_0.10,9,NCT00395616,Comparison Between Type A Botulinum Toxin Injection and Corticosteroid Injection in the Treatment of Tennis Elbow,CONFLICT,0,-53.745467906845356,0.5001201384455282,0.4001201384455282
+34,V5_lambda_0.10,10,NCT00888225,Tennis Elbow Trial,CONFLICT,0,-51.465750024125704,0.425672285646957,0.32567228564695705
+34,V5_lambda_0.20,1,NCT00130949,ALGRX 4975 in the Treatment of Tennis Elbow,CONFLICT,1,-69.05262609555035,1.0,0.8
+34,V5_lambda_0.20,2,NCT00119704,Treatment of Tennis Elbow With Botulinum Toxin,CONFLICT,1,-65.53252374831075,0.8850453982180627,0.6850453982180627
+34,V5_lambda_0.20,3,NCT00975442,Effects of Eccentric Training for Patients With Lateral Epicondylalgia,CONFLICT,0,-61.929095421000405,0.767369652585114,0.567369652585114
+34,V5_lambda_0.20,4,NCT00110318,Trial of Physiotherapy and Corticosteroid Injections in Lateral Epicondylalgia,CONFLICT,2,-59.652849933555856,0.6930351964371805,0.49303519643718047
+34,V5_lambda_0.20,5,NCT00438672,Corticosteroid Injection for Common Upper Extremity Problems,CONFLICT,1,-58.31613917377285,0.6493827574082458,0.4493827574082458
+34,V5_lambda_0.20,6,NCT00160303,Efficacy Study of Prolotherapy vs Corticosteroid for Tennis Elbow,CONFLICT,0,-57.52469189848735,0.623536774142109,0.42353677414210894
+34,V5_lambda_0.20,7,NCT00930709,Botulinum Toxin Versus Active Strength Training in the Treatment of Lateral Epicondylitis,CONFLICT,1,-55.40139306470387,0.5541970368776408,0.35419703687764076
+34,V5_lambda_0.20,8,NCT00631501,Doxycycline for Lateral Epicondylalgia - RCT,CONFLICT,1,-53.839692606622734,0.5031971975115593,0.3031971975115593
+34,V5_lambda_0.20,9,NCT00395616,Comparison Between Type A Botulinum Toxin Injection and Corticosteroid Injection in the Treatment of Tennis Elbow,CONFLICT,0,-53.745467906845356,0.5001201384455282,0.30012013844552815
+34,V5_lambda_0.20,10,NCT00888225,Tennis Elbow Trial,CONFLICT,0,-51.465750024125704,0.425672285646957,0.22567228564695702
+34,V5_lambda_0.30,1,NCT00130949,ALGRX 4975 in the Treatment of Tennis Elbow,CONFLICT,1,-69.05262609555035,1.0,0.7
+34,V5_lambda_0.30,2,NCT00119704,Treatment of Tennis Elbow With Botulinum Toxin,CONFLICT,1,-65.53252374831075,0.8850453982180627,0.5850453982180628
+34,V5_lambda_0.30,3,NCT00975442,Effects of Eccentric Training for Patients With Lateral Epicondylalgia,CONFLICT,0,-61.929095421000405,0.767369652585114,0.46736965258511404
+34,V5_lambda_0.30,4,NCT00110318,Trial of Physiotherapy and Corticosteroid Injections in Lateral Epicondylalgia,CONFLICT,2,-59.652849933555856,0.6930351964371805,0.3930351964371805
+34,V5_lambda_0.30,5,NCT00438672,Corticosteroid Injection for Common Upper Extremity Problems,CONFLICT,1,-58.31613917377285,0.6493827574082458,0.3493827574082458
+34,V5_lambda_0.30,6,NCT00160303,Efficacy Study of Prolotherapy vs Corticosteroid for Tennis Elbow,CONFLICT,0,-57.52469189848735,0.623536774142109,0.32353677414210896
+34,V5_lambda_0.30,7,NCT00930709,Botulinum Toxin Versus Active Strength Training in the Treatment of Lateral Epicondylitis,CONFLICT,1,-55.40139306470387,0.5541970368776408,0.2541970368776408
+34,V5_lambda_0.30,8,NCT00631501,Doxycycline for Lateral Epicondylalgia - RCT,CONFLICT,1,-53.839692606622734,0.5031971975115593,0.20319719751155935
+34,V5_lambda_0.30,9,NCT00395616,Comparison Between Type A Botulinum Toxin Injection and Corticosteroid Injection in the Treatment of Tennis Elbow,CONFLICT,0,-53.745467906845356,0.5001201384455282,0.20012013844552817
+34,V5_lambda_0.30,10,NCT00888225,Tennis Elbow Trial,CONFLICT,0,-51.465750024125704,0.425672285646957,0.12567228564695704
+34,V5_lambda_0.50,1,NCT00130949,ALGRX 4975 in the Treatment of Tennis Elbow,CONFLICT,1,-69.05262609555035,1.0,0.5
+34,V5_lambda_0.50,2,NCT00119704,Treatment of Tennis Elbow With Botulinum Toxin,CONFLICT,1,-65.53252374831075,0.8850453982180627,0.3850453982180627
+34,V5_lambda_0.50,3,NCT00975442,Effects of Eccentric Training for Patients With Lateral Epicondylalgia,CONFLICT,0,-61.929095421000405,0.767369652585114,0.267369652585114
+34,V5_lambda_0.50,4,NCT00110318,Trial of Physiotherapy and Corticosteroid Injections in Lateral Epicondylalgia,CONFLICT,2,-59.652849933555856,0.6930351964371805,0.19303519643718048
+34,V5_lambda_0.50,5,NCT00438672,Corticosteroid Injection for Common Upper Extremity Problems,CONFLICT,1,-58.31613917377285,0.6493827574082458,0.1493827574082458
+34,V5_lambda_0.50,6,NCT00160303,Efficacy Study of Prolotherapy vs Corticosteroid for Tennis Elbow,CONFLICT,0,-57.52469189848735,0.623536774142109,0.12353677414210895
+34,V5_lambda_0.50,7,NCT00871208,Trial of Treatment of Atopic Dermatitis With Concurrent Altabax® and Topical Low-Potency Corticosteroids Versus Low-Potency Corticosteroid Mono-therapy,INSUFFICIENT_EVIDENCE,UNJUDGED,-41.407182076074804,0.0971935771027349,0.0971935771027349
+34,V5_lambda_0.50,8,NCT00930709,Botulinum Toxin Versus Active Strength Training in the Treatment of Lateral Epicondylitis,CONFLICT,1,-55.40139306470387,0.5541970368776408,0.05419703687764077
+34,V5_lambda_0.50,9,NCT00631501,Doxycycline for Lateral Epicondylalgia - RCT,CONFLICT,1,-53.839692606622734,0.5031971975115593,0.0031971975115593354
+34,V5_lambda_0.50,10,NCT00395616,Comparison Between Type A Botulinum Toxin Injection and Corticosteroid Injection in the Treatment of Tennis Elbow,CONFLICT,0,-53.745467906845356,0.5001201384455282,0.00012013844552816177
+34,V5_lambda_1.00,1,NCT00871208,Trial of Treatment of Atopic Dermatitis With Concurrent Altabax® and Topical Low-Potency Corticosteroids Versus Low-Potency Corticosteroid Mono-therapy,INSUFFICIENT_EVIDENCE,UNJUDGED,-41.407182076074804,0.0971935771027349,0.0971935771027349
+34,V5_lambda_1.00,2,NCT00130949,ALGRX 4975 in the Treatment of Tennis Elbow,CONFLICT,1,-69.05262609555035,1.0,0.0
+34,V5_lambda_1.00,3,NCT00631020,"Youth Smoking Cessation: Therapy +/- ""The Patch""",INSUFFICIENT_EVIDENCE,UNJUDGED,-38.43095203749875,0.0,0.0
+34,V5_lambda_1.00,4,NCT00119704,Treatment of Tennis Elbow With Botulinum Toxin,CONFLICT,1,-65.53252374831075,0.8850453982180627,-0.11495460178193728
+34,V5_lambda_1.00,5,NCT00975442,Effects of Eccentric Training for Patients With Lateral Epicondylalgia,CONFLICT,0,-61.929095421000405,0.767369652585114,-0.23263034741488597
+34,V5_lambda_1.00,6,NCT00110318,Trial of Physiotherapy and Corticosteroid Injections in Lateral Epicondylalgia,CONFLICT,2,-59.652849933555856,0.6930351964371805,-0.3069648035628195
+34,V5_lambda_1.00,7,NCT00438672,Corticosteroid Injection for Common Upper Extremity Problems,CONFLICT,1,-58.31613917377285,0.6493827574082458,-0.3506172425917542
+34,V5_lambda_1.00,8,NCT00160303,Efficacy Study of Prolotherapy vs Corticosteroid for Tennis Elbow,CONFLICT,0,-57.52469189848735,0.623536774142109,-0.37646322585789105
+34,V5_lambda_1.00,9,NCT00930709,Botulinum Toxin Versus Active Strength Training in the Treatment of Lateral Epicondylitis,CONFLICT,1,-55.40139306470387,0.5541970368776408,-0.44580296312235923
+34,V5_lambda_1.00,10,NCT00631501,Doxycycline for Lateral Epicondylalgia - RCT,CONFLICT,1,-53.839692606622734,0.5031971975115593,-0.49680280248844066
